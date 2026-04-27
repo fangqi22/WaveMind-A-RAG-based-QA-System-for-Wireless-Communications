@@ -1,4 +1,4 @@
-# Team RAG Knowledge｜团队 RAG 智能知识库
+# WaveMind｜A-RAG-based-QA-System-for-Wireless-Communications
 
 > 基于 **Spring Boot 3 + LangChain4j** 实现的企业 / 团队级 RAG 问答系统：支持文档批量入库、语义分块、**BM25 + 向量混合检索（RRF 融合）**、查询重写、对话短期记忆、SSE 流式问答，并内置 RAGAS 评测管线。
 
@@ -6,6 +6,24 @@
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.6-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![LangChain4j](https://img.shields.io/badge/LangChain4j-0.35.0-blue.svg)](https://docs.langchain4j.dev/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+---
+
+## ✨ 功能
+
+![WaveMind RAG系统使用界面](images/使用界面.png)
+
+**WaveMind** 是一套面向**无线通信**领域的检索增强问答系统（RAG QA System）。它解决的是这样一类痛点：3GPP 协议、IEEE 802.11/802.15 标准、设备手册、内部技术规范、教学讲义……动辄上千页 PDF，工程师 / 学生 / 技术支持人员要在里面找到一个具体的参数定义、流程描述或公式来源，往往要翻半小时；通用大模型直接回答又会胡编乱造、张冠李戴。WaveMind 把这些"散落在 PDF / Word / Markdown 里的领域知识"系统化地接管，用"先精确检索，再让大模型基于真实片段作答"的方式，把回答牢牢约束在你自己的知识库范围内。
+
+整个系统的使用流程很简洁，分两步：
+
+**① 建库 —— 一次性把你的资料喂进去。** 通过 Web 界面或 `/api/document/upload[-batch]` 接口，可以一次性上传一组 PDF / Word / Markdown / TXT 文档，并打上业务标签（如 `5G NR 协议`、`Wi-Fi 7 白皮书`、`实验室内部文档`）。系统会自动完成「文档解析 → 语义分块 → 向量化 → 双写入库」：分块结果同时写进 **MySQL**（供 BM25 关键词检索）和 **Pinecone**（供向量语义检索），并且分块策略基于**句向量余弦相似度动态切分**，避免把一个公式、一段协议流程从中间硬截开。批量上传走串行调度，单个文件失败不会拖垮整批。
+
+**② 问答 —— 像和同事聊天一样提问。** 用户在前端输入自然语言问题（如"NR 帧结构里 SCS 30 kHz 对应的 slot 长度是多少？"、"PUSCH 的 DMRS 配置类型 1 和类型 2 区别"），系统先做一次**查询重写**把口语化提问改写成更利于检索的形式，然后并行跑 **BM25 + 向量检索** 两路召回，用 **RRF（Reciprocal Rank Fusion）** 融合排序，挑出最相关的若干段原文喂给大模型，最后通过 **SSE 流式输出**把答案逐字推送到前端。多轮对话由短期记忆模块（In-Memory 或 Redis）维持上下文，支持"上一个问题里说的那个参数……"这类指代式追问。如果知识库里压根没相关内容，系统会直接回答"不知道"而不是编造 —— 这是无线通信这种**对正确性极度敏感**的场景必须坚守的底线。
+
+为了量化效果，仓库内置了一条 **RAGAS 评测管线**（`eval/` 目录）：从知识库自动生成 golden set → 调用问答接口采集答案 → 用 `faithfulness / answer_relevancy / context_precision / context_recall` 四项指标打分 → 输出可读报告。任何一次检索/分块/prompt 的改动，都可以跑一遍评测看回归，避免"调一个参数，肉眼觉得变好了，其实整体退化"的常见陷阱。
+
+**典型适用场景**：通信协议技术答疑、设备故障知识库、运营商网优手册查询、高校无线通信课程助教、研发团队内部技术 wiki 智能问答。
 
 ---
 

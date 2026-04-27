@@ -1,0 +1,468 @@
+6563::What does the new algorithm weight when generating the similarity matrix?
+6563::What is the key idea of the spectral clustering algorithm according to the text?
+6598::What algorithm is conducted to cluster the eigenvectors corresponding to the K minimum eigenvalues?
+6598::According to Algorithm 1, which specific parameters are normalized in the first loop?
+6623::What frequency was used for the data measured in the hall environment?
+6623::Where are the details of the data measured in the hall environment shown?
+6648::What is the title of the article cited as reference [1]?
+6648::Which laboratory provided support under Grant RCS2020ZT008?
+6651::What is the title of the paper authored by X. Chen, S. Zhang, and Q. Li?
+6651::In which journal and volume was Pedersen's paper on channel characterization for wideband large-scale antenna systems published?
+6664::What is the title of the paper authored by U. V. Luxburg published in 2007?
+6664::In which conference proceedings was the paper "A framework for automatic clustering of parametric MIMO channel data including path powers" published?
+6321::Who is the corresponding author mentioned in the text?
+6321::Which university are Jiao Luo, Xi Liao, and Yang Wang affiliated with?
+6328::What factors cause THz channels to be more susceptible to the influence of scatterers?
+6328::How do channel characteristics in the THz band compare to those in the millimeter-waveband?
+6376::What condition must a randomly selected point meet to be designated as a core point in DBSCAN?
+6376::What is the potential limitation of using a larger eps value in DBSCAN?
+6386::What range are the three parameters mapped to after the above processing?
+6386::According to the text, what elements constitute the parameter set A used for calculating entropy values?
+6429::What frequency range was used for the data obtained from the hallway scenario?
+6429::Which two scenarios are focused on during the investigation of channel characteristics within each cluster?
+6476::What indices are depicted in Figs. 6 and 7 for the KPM, GMM, DBSCAN, SC, and proposed algorithms?
+6476::In the LoS case, what leads to a relatively dense cluster distribution with small intercluster distances?
+6196::Which three clustering methods are identified as the most effective in the text?
+6196::According to the text, what type of data do these clustering methods process?
+6208::Which statistical characteristic is specifically used for adaptive threshold selection in the improved MCD method?
+6208::What is the purpose of improving the definition of cluster centroids and tracking evaluation?
+6243::What does T3 represent in the proposed algorithm?
+6243::According to the pseudo-code, what condition must be satisfied to trigger the selection of the MPC with the highest power among the MPCs with the minimum snapshot index?
+6255::What do the STCs in the near area (within 10 m) correspond to based on the manual comparison with the real environment?
+6255::How do the real-world correspondences of STCs differ between the near area (within 10 m) and the far area (around 30 m along the X axis)?
+6262::What does the color of each point in the background represent?
+6262::Which four parameters are plotted against time in subfigures (a) through (d)?
+6300::Which journal published the paper titled 'An empirical random-cluster model for subway channels based on passive measurements in umts'?
+6300::Who are the authors of the paper 'Trajectory-joint clustering algorithm for time-varying channel model- ing'?
+8092::What is the term used to refer to the winner neuron found in the competition layer of the SOM algorithm?
+8092::What is the first step in the brief summary of the SOM algorithm?
+8096::What values does the neighborhood radius usually take?
+8096::What does the neighborhood radius determine regarding the neuron update process?
+8247::Which two functions are used separately to cluster MPCs in order to analyze the validity of the proposed Gaussian–Sinc function?
+8247::What specific impact of the Gaussian function leads to the over-aggregation of MPCs circled by solid line ellipses in Fig. 10(a)?
+8272::What is the title of the paper authored by He et al. published in IEEE Trans. Wireless Commun. in November 2017?
+8272::In which publication was the article Kohonen network by T. Kohonen and T. Honkela published?
+8299::What is her current academic position and institution?
+8299::What department name replaced the Radio Laboratory at TKK at the beginning of 2008?
+8302::What award did Dr. Geng receive in 2014?
+8302::From which university did Zihao Fu receive his B.Sc. degree in 2018, and what degree is he currently pursuing there?
+6043::What is the name of the new algorithm developed to overcome the limitations of KPD?
+6043::Which specific cluster statistics are analyzed using the newly developed algorithm?
+6094::How are all the points assigned to the key points after they are initialized as centroids?
+6094::What condition must be met for two clusters to be merged into a bigger cluster?
+6101::What does Fig. 2 show regarding the intra-cluster power spectra of the cluster extracted by KPD?
+6101::According to the text, what does the observation of multiple peaks in both delay and DoD domain indicate?
+6113::Why may the value of the nearest neighbors K shrink at different levels of the KPD implementation?
+6113::What does the variable M represent in the empirical selection formula K = √ M/2?
+6127::Why did the authors conduct comparison experiments on synthetic channels instead of using measurements?
+6127::How many different synthetic channels were used for the comparison experiments?
+6133::What do the blue dots represent in the clustering results shown in Fig. 4?
+6133::What is the primary purpose of the experiments described in the text?
+5131::What are the email addresses provided for Lijian Xin and Chen Huang?
+5131::Which research institution is shared by both Lijian Xin and Cheng-Xiang Wang according to the text?
+5236::According to the text, under what condition does ρ∗xj equal 1?
+5236::What does δxi represent in the given context?
+5243::What is the preliminary criterion used to select key MPCs after calculating the slopes between consecutive MPCs?
+5243::Why is γxi = 1 not used as the basis for selecting key MPCs?
+5279::Which metrics are implemented to evaluate the compactness and separation of the clustering results?
+5279::What serves as the benchmark when the existing KPD algorithm is evaluated and compared?
+5304::What does the fact that the F measure and the silhouette coefficient S do not change with the increase of K indicate?
+5304::According to the text, what are the reasons for the method's robustness to the user-specified parameter K?
+5402::What is the title of the paper authored by K. Haneda et al. published in February 2013?
+5402::What are the distinct focus areas indicated in the subtitles of Part I and Part II of the 'Artificial intelligence enabled radio propagation for communications' series by Huang et al.?
+5596::What specific type of clustering has not been thoroughly researched according to the text?
+5596::What underlying technique is the proposed MP-NN-RMS algorithm based on?
+5618::In future B5G/6G communication systems, what does accurate cluster-based channel characterization exceed?
+5618::What properties of environmental elements does accurate cluster-based channel characterization provide critical technical support for characterizing?
+5796::What are the three specified outputs of the algorithm?
+5796::What condition must be met for the Core Loop to continue executing?
+5822::Which algorithm demonstrates a superior recognition rate Rrec for PAS and F-measure for MPCs?
+5822::How does the proposed algorithm compare to conventional methods in clustering power spectrum and MPCs?
+5907::What causes the abnormal high values of SC when K is equal to one?
+5907::What happens to the SC when samples are separated into excessively small clusters with only several points per cluster?
+5942::What is the publication date of the paper authored by C. Wang, J. Zhang, and F. Tufvesson?
+5942::In which journal was the paper titled 'Measurement-based 3D channel modeling with cluster-of-scatterers estimated under spherical-wave assumption' published?
+5528::Which algorithm is used to obtain the best solution P* in equation (2)?
+5528::According to the text, what does the best solution P* indicate?
+5531::What do the moving probabilities from MPC Ax in snapshot Si to the MPCs in snapshot Si+1 reflect?
+5531::According to the text, what condition implies that MPCs By1 and By2 belong to the same cluster?
+5555::What specific issue occurs when the PT is set to a low value of 0.65?
+5555::What metric and how many simulations are used to validate the proposed algorithm with different PT settings?
+5564::How many successive snapshots are considered in both scenarios shown in Fig. 5?
+5564::What does the text state about the proposed algorithm's performance in a complex scenario with more than 100 MPCs?
+5567::What specific factor considered in the tracking process enhances the accuracy of the tracking algorithm?
+5567::According to the description of Fig. 5, how many clusters and how many MPCs per cluster are configured for the channel in the clustering results shown in (a)–(d)?
+5577::What is the title of the paper authored by R. He et al. published in June 2016?
+5577::Which journal published Molisch's paper on industrial ultra-wideband channels?
+4172::What topics are covered in Section IV according to the text?
+4172::Which algorithm is used to estimate the SPs from the building layout map in the proposed method?
+4232::What is the initial value assigned to variable m in Algorithm 1?
+4232::What is the stated purpose of the variable m in the initialization step?
+4331::What three characteristics do clusters exhibit when they are a mixture of strong MPCs scattered from different IOs?
+4331::According to the text, what might explain why some clusters have centroid locations that do not correspond to any IOs?
+4360::Under what conditions do SB and DB clusters usually not have small spreads?
+4360::What does the comparison of median eigenvalues indicate about the KPM clustering results compared to the proposed method?
+4415::What position did he hold at the Tokyo Institute of Technology in 2007?
+4415::In which year did he join Niigata University as an Associate Professor?
+4419::From which institution did Lawrence Materum receive his B.S. degree in electronics and communication engineering?
+4419::What was the specific major of Lawrence Materum's M.S. degree in electrical engineering?
+4579::Which section provides the details on utilizing MOT tools for MPC tracking?
+4579::How do neural networks such as TrackFormer contribute to MOT performance according to the text?
+4580::What is the name of the neural network proposed in this section to track MPCs?
+4580::What is the primary purpose of using neural networks like TrackFormer in the field of MOT, and what benefit does it bring?
+4602::What is the goal of the evolution training stage?
+4602::Which specific network components are mentioned as part of the evolution training stage?
+4606::What component's computation flow is illustrated in Fig. 5?
+4606::According to the text, what specific data is first input into the LSTM before collecting the output after the MLP decoder fw?
+4636::What is the publication date of the paper titled 'Trajectory-joint clustering algorithm for time-varying channel modeling'?
+4636::In which journal was the paper 'On mm-wave multipath clustering and channel modeling' published?
+4643::In which journal and when was the paper "An ESPRIT-based supervised channel estimation method using tensor train decomposition for mmwave 3-D MIMO-OFDM systems" published?
+4643::What dataset is introduced in reference [13], and what communication technologies does it target?
+4657::What parameters are used to model multipath propagation in the double directional channel model?
+4657::What two components compose the direction parameter in the double directional channel model?
+4683::How is the next cluster centroid with the highest value marked in figure (c)?
+4683::What does using a tracking algorithm during the clustering process provide?
+4702::What is the consequence of applying a simple distance-based matching to snapshot n+2?
+4702::How does the matching scenario differ between snapshot n+1 and snapshot n+2?
+4714::What estimator was used to process the measurement data to obtain parameters of the individual MPCs?
+4714::In addition to azimuth and elevation angles, what other parameters were determined?
+4745::What does the publication state regarding the detailed separation into LOS and NLOS parameters?
+4745::What is the content description of Table I mentioned in the text?
+4764::Who are the authors of the paper titled "Multi-link mimo channel modeling using geometry-based approach"?
+4764::In which conference was the paper "Tracking Time-Variant Cluster Parameters in MIMO Channel Measurements" published?
+4788::What causes path fading during the process of signal propagation?
+4788::What are the respective causes of shadow fading and the Doppler effect in signal propagation?
+4806::What specific information of MPCs does the clustering method in [6] consider?
+4806::What is the main limitation of the ordered cluster algorithm presented in [6]?
+4819::How is the clustering accuracy described in dynamic time-variant channels?
+4819::What must be done to the characteristics of time-variant channels during the clustering analysis process?
+4842::What method is used to estimate the parameters of distributions in this paper?
+4842::According to the text, what is the relationship between MPC lifetime and the mean values of MPC delay and azimuth?
+4844::What is the fixed number of randomly generated MPCs used to validate the proposed algorithm?
+4844::In which channel model is the simulation validation performed?
+4848::How are the moving paths of MPCs plotted?
+4848::What problem does the proposed novel framework of clustering and tracking algorithm aim to solve?
+7825::What range did the number of actual RX positions collected per transmitter vary between?
+7825::Why did the number of actual RX positions collected per transmitter vary?
+7857::Why were MPCs from eight small-scale acquisitions aggregated for the analysis?
+7857::What limitation did clusters from a single acquisition present for robust statistical characterization?
+7872::What framework is proposed to deal with the challenge of tracking multiple cursors with real measurements?
+7872::What specific issues occur in computer vision object tracking that are similar to the challenges in cursor tracking?
+7879::What is combined across all dimensions to formulate a single cost between the two cursors?
+7879::What does the symbol c jk, jk+1 represent in the provided text?
+7942::Along which segments of the loop were reflections from the tables on the left side of the room mostly detected?
+7942::What corresponds with the third corner of the loop at k = 95?
+7999::Where was Ruoyu Sun born?
+7999::What are the current research interests of the Computer Engineer mentioned in the text?
+4910::What may happen to clusters at the edge of the visibility region when locations are considered singularly?
+4910::Which technical limitations are mentioned as factors that can affect cluster perception?
+4915::Why is the birth–death process not observable?
+4915::What occurs in references [28]–[30] according to the text?
+4923::What is identified as the key to the success of the algorithm?
+4923::Why is the mmWave channel considered sparse, and what components represent it?
+4924::What physical phenomenon causes the mmWave channel to be considered sparse?
+4924::Why were eight small-scale acquisitions per location aggregated?
+4971::What is the exact title of the paper authored by D. He et al.?
+4971::In which month and year was the paper titled 'Millimeter-wave channel measurement based ray-tracing calibration and analysis in metro' published?
+4976::What is the title of the paper authored by Ai et al.?
+4976::What are the volume, issue number, and publication date for the paper by K. Guan et al.?
+5047::What does number(k) represent in the text?
+5047::Based on what are both thresholds calculated?
+5058::How can the evolution of clusters be clearly tracked in the proposed algorithm?
+5058::What is the difference in ID assignment between an old cluster and a new cluster in the proposed algorithm?
+5060::At what frequency is the simulation conducted?
+5060::What tool is used to establish the deterministic channel simulation for validating the proposed algorithm?
+5073::How many snapshots are recorded in the ray-tracing simulator?
+5073::What factors are used to weight the centroids during the clustering process?
+5113::Who is the author of the Ph.D. dissertation titled "Integrated simulation of communication applications in vehicular environments"?
+5113::What is the title of the MATLAB implementation document published in May 2005?
+5114::What is the publication date mentioned for the MATLAB Implementation of the Interim Channel Model for Beyond-3G Systems (SCME)?
+5114::Which institution is the authorized licensed use limited to for this document?
+4427::In mobile communications, how is the wireless channel widely considered?
+4427::What is the proposed power weighted dynamic multi-path components (MPCs) tracking algorithm based on?
+4431::What was the method finally validated by using?
+4431::How was the method's performance described after validation?
+4453::How is a trajectory t defined in the text?
+4453::What does the trajectory t = (Ama ,Bmb) signify regarding the MPCs in snapshots Si and Si+1?
+4465::What do the parameters τ and α represent in the trajectory set (Φ, τ, α) of an MPC?
+4465::What is used as the measure between two MPCs in continuous snapshots?
+4466::What do β1, β2, and β3 represent in the aggregated pairwise probability formula?
+4466::What specific values are assigned to α1, α2, and α3 in this case?
+4505::What method is used to solve the problem of seeking potential position?
+4505::In what specific scenarios can the tracking algorithm correctly recognize trajectories?
+6944::Who are the corresponding authors mentioned in the text?
+6944::Which grant numbers are associated with the Fundamental Research Funds for the Central Universities?
+6951::What is of vital importance for the design, optimization, and evaluation of U2V mmWave communication systems?
+6951::According to the text, what are the three specific purposes that require the design of accurate channel models for U2V mmWave communication systems?
+6979::What type of communications do the mentioned research works mainly focus on?
+6979::Which communication scenario currently involves very few ML-based channel parameter estimation or modeling studies?
+7033::What do αrx n,m(t; θg) and βrx n,m(t; θg) represent respectively?
+7033::According to the text, what is the mathematical expression for calculating the phase caused by rotation?
+7174::What is the optimal cluster number (Nk) for this case?
+7174::According to the text, what does the normalized SSE value of 0.11 demonstrate?
+7181::What does Figure 8 display according to the provided text?
+7181::According to the text, what two things would have some deviations between them?
+6672::What distance measure is used by the four clustering techniques introduced in the work?
+6672::Which evaluation metric is used to compare the newly evolved techniques, and what specific aspect of clustering quality does it assess?
+6757::What criterion is used to combine closely spaced clusters in step 3?
+6757::How are the final clustering results obtained in step 4?
+6761::What happens to the unlabeled MPC u and the algorithm's process if the neighbor criteria is not satisfied?
+6761::How is cluster Cj structured when the criteria is satisfied?
+6834::For the majority of Rx positions, what happens to the identified clusters when SC-KPM is used for clustering?
+6834::Why are the results of the SC-KPM clustering method in good agreement with the measurement environment?
+6845::What does the 3-D model emulate for the RT simulation?
+6845::What simulation results are presented after the description of the 3-D model?
+6877::How are clustering techniques with environment-dependent user-defined parameters observed to perform?
+6877::Which specific clustering techniques might experience improved performance by adopting environment-dependent user-defined parameters?
+7399::What is the first step to develop a cluster based channel model, and what does it allow to be parameterized?
+7399::Which method has been used for a long time in the past to cluster MPCs?
+7426::What parameters are required for DBSCAN according to the text?
+7426::How do the parameter requirements differ between the method requiring cluster initialization and DBSCAN?
+7444::According to the text, which three parameters do MPCs within the same cluster tend to have similarly?
+7444::What does the variable 'h' represent in the mathematical expression provided for each snapshot?
+7520::What does the proposed clustering algorithm assume regarding the estimation of MPCs?
+7520::Why are individual MPCs considered correlated and cannot be assumed independent in natural environments?
+7621::What value of K is used in the algorithm to ensure the compactness of clustering?
+7621::Why does the algorithm use K = √ T/2 instead of K = √ 2T?
+7650::What is the title of the paper authored by E. Bonek?
+7650::In which journal and year was the paper "The COST 2100 MIMO channel model" published?
+3787::What does Section II-A define?
+3787::What type of flights and scenarios were involved in the measurement campaign at Tongji University?
+3842::What does the variable M represent in the equation for the estimated time-varying channel impulse response?
+3842::According to the text, what do the symbols νi,l and τi,l respectively denote for the lth path?
+3851::What is the approximate range of horizontal distances in which the UAV's speed is stable?
+3851::What three factors are combined for the statistical fittings proposed after graphically showing the sample case results?
+3860::What does Fig. 4(a) display?
+3860::What is the difference between the contents of Fig. 4(a) and Fig. 4(b)?
+4085::In which year did Xuesong Cai receive his Ph.D. (Hons.) degree?
+4085::What are the research interests mentioned in the text?
+4088::Where did he work as a Post-Doctoral Research Fellow from 2018 to 2020?
+4088::What are the differences in his section affiliation and external cooperation between the period 2018-2020 and the period since April 2020?
+599::In which domain did Saleh and Valenzuela observe multipath clustering?
+599::According to the authors' understanding, what constitutes a multipath cluster?
+600::According to the authors' understanding, what constitutes a multipath cluster?
+600::Based on the experimental investigations cited, how does the fading type differ between line-of-sight (LOS) and non-line-of-sight (NLOS) scenarios?
+619::According to the text, which fading distribution do LOS clusters exhibit?
+619::How do the statistical distributions of NLOS clusters and LOS clusters differ based on the findings?
+718::What specific value does the method state instead of a distribution function of the power?
+718::Why does the method avoid stating a distribution function of the power?
+745::What is the definition of the Rice factor?
+745::How does the simulation differentiate fading models based on the CAS value?
+844::What are the researcher's current areas of research?
+844::Which specific techniques are used for joint channel estimation and data detection/decoding in multi-user communication systems?
+892::In which scenarios might these models exhibit poor performance?
+892::What coherent information is usually not adequately exploited regarding MPC parameter estimation?
+913::What specific data processing tasks are elaborated in Section IV?
+913::Which section investigates the established dynamic channel model, and what is it based on?
+1023::What do the colors of the dots represent in the visualization?
+1023::What is the purpose of selecting the value of ηMCD,2 practically?
+1133::What distribution does the cluster born delay obey in both scenarios?
+1133::What can the established dynamic model provide valuable reference for?
+1183::What is the title of the paper authored by Maulik and S. Bandyopadhyay?
+1183::Who are the editors of the publication containing the paper by K. Kryszczuk and P. Hurley?
+1220::For which type of mobile terminals is the measurement technique now well established?
+1220::Which organizations did he liaise with while chairing the COST groups for over-the-air tests of MIMO terminals?
+3329::Which Spanish agency provided funding under Grant RED2018-102668-T and Grant PID2019-104958RB-C42?
+3329::What EU funds and programs are mentioned as providing partial support?
+3344::What type of channel models are necessary to perform cost-efficient communications performance evaluations based on simulations?
+3344::What factor causes the A2G propagation channel for UAVs to be time-variant?
+3361::What is the basis for proposing the dynamic A2G propagation channel model for UAVs?
+3361::What are the specific ranges of height values and UAV-BS distances analyzed to ensure the model's broad applicability?
+3484::By what criterion are the tracked trajectories ordered?
+3484::Why is the delay value of LoS paths more predictable compared to NLoS paths?
+3496::What does Section IV-D study?
+3496::Which section provides the correlation coefficients between the different statistical parameters extracted for the trajectories?
+3536::What method is used to obtain the values of kq and bq for each trajectory?
+3536::In Fig. 12a, how are LoST and NLoSTs visually distinguished?
+1276::What is one probable reason for the difficulty in installing channel measurement systems on small-sized UAVs?
+1276::According to the text, what are the spatial characteristics of low-altitude A2G channels essential for?
+1351::Why were only the latter 16×180 CIRs considered for the following investigations?
+1351::In the notation h(m, t, τ), what do the variables m, t, and τ indicate respectively?
+1420::To which port of the primary USRP was the Tx RF port of this USRP directly connected?
+1420::What component was added to the cable used for the direct connection?
+1439::Why is it essential to determine an appropriate value for L in the measurement snapshot process?
+1439::According to the text, how is the appropriate value of L selected using the AIC principle, and what does this selection equivalently represent?
+1455::What principle does this work utilize instead of other methods like K-Power-Means (KPM) found in the literature?
+1455::Based on the HRPE results for measured channels, what observation supports the use of the chosen principle?
+1608::In which conference proceedings was the paper 'UWB channel sounding and modeling for UAV air-to-ground propagation channels' published?
+1608::According to reference [35], what is the title of the paper authored by J. Rodríguez-Piñeiro, Z. Huang, X. Cai, T. Domínguez-Bolaño, and X. Yin?
+2955::What are the three main applications of the model mentioned in the text?
+2955::According to the text, what specific identification task can this model assist with?
+2992::What two elements are included in the described propagation environment?
+2992::In the formula for the last hop, what does the variable S represent, specifically in the case of the LoS component?
+2994::What does the variable dU represent in the provided text?
+2994::What are the values assigned to coefficients A and C in equation (4)?
+3084::What type of fit is obtained for the trajectory defined by the delays of the IMPCs?
+3084::By what criterion are the IMPCs ordered when contained in the non-overlapping SMPCs?
+3091::What does the set G represent in Algorithm 2?
+3091::Which algorithm is specifically mentioned for the detection of LMPCs?
+3147::What is the primary function of the GPS-disciplined oscillator?
+3147::What are the latitude and longitude coordinates for the starting point and the end point?
+1::What hardware devices should be used to transmit and receive data in the OFDM project?
+1::According to the project advice, what is the recommended approach for incorporating new components into the implementation?
+3::What should be plotted at different stages of the system to verify that the signal is as expected?
+3::Why is it recommended to start using the emulated AWGN channel mode with a high SNR?
+12::What hardware components are specified for transmitting and receiving data in the OFDM project?
+12::According to the project instructions, which part of the previously developed single carrier system code can be reused?
+14::What is the purpose of implementing the transmitter and receiver parts side by side?
+14::Why does the text recommend starting transmission with an emulated AWGN channel mode at a high SNR?
+18::How much time is allocated for the presentation and the question session during the last week of the semester?
+18::What should the presentation essentially consist of, and how should the speaking content be distributed among group members?
+21::What three items must each group upload to Moodle after the presentation?
+21::How many students per group are required to submit the project to Moodle, and what information regarding the group members must be included?
+2557::Which section handles the possible usage of multi-band transceivers?
+2557::What are the respective contents of section IV and section V?
+2668::What does communication processing flexibility refer to?
+2668::What are the hardware requirement and potential benefit of time-multiplexing FMCW and other waveforms?
+2722::What is the relationship between the signaling overhead for radar excitation and the carrier frequency?
+2722::How does the signaling overhead for radar excitation change as the target velocity increases?
+2812::What specific information is mentioned to be exploited for beamforming as a further example?
+2812::Besides the main options described in section III.B.4, what is required for the other promising waveform alternatives and extensions for JCAS?
+2814::What scheme uses 2-D transformations on top of OFDM as an alternative to DFT-spreading?
+2814::According to the text, what type of channels is the OTFS scheme especially suited for?
+2868::In which city and country was the conference for the paper "FMCW radar with broadband communication capability" held?
+2868::What is the title of the paper authored by C.-H. Wang and O. Altintas?
+1700::What happens to a path's geometrical parameters, such as the direction of arrival, with respect to individual array elements in such cases?
+1700::Under what condition does the invalidity of SSC become more evident?
+1837::Where was the Tx antenna positioned during the measurement campaign?
+1837::How many different positions of the Rx virtual array were measured, and in which figures are their locations marked?
+1898::What does the MCD clustering algorithm not need to initialize or pre-assume compared to the K-power means algorithm?
+1898::How does the updated MCD clustering algorithm proposed in this work differ from the versions introduced in references [42] and [38]?
+2017::What are the two main capabilities of SSCMs when scatterers' locations are specified?
+2017::The ability of SSCMs to depict environment composition from a propagation perspective is considered an advantage for the development and verification of what technique?
+2054::What is the title of the paper authored by Yang and published in October 2021?
+2054::Which journal published the paper titled 'Cluster characteristics in a MIMO indoor propagation environment'?
+2066::Which university is the authorized licensed use limited to?
+2066::What is the exact date and time the document was downloaded from IEEE Xplore?
+2124::What types of radars were studied for channel modeling in references [8] and [9]?
+2124::How does the research focus of references [10] and [11] differ from the focus of this paper?
+2232::What are the reasons for using the SAGE algorithm to extract multipath components (MPCs) of the channel?
+2232::In the given observation model, what does the variable N_f represent?
+2233::What does N f represent according to the provided text?
+2233::According to equation (11), what is the difference between H ( f ; θm) and ω( f )?
+2234::What does ω(f) represent in equation (11)?
+2234::Which subset of parameters is updated in each iteration of the SAGE algorithm?
+2282::What metric does the MPC trajectory association algorithm use to measure the similarity of MPC parameters for adjacent snapshots?
+2282::Under what condition are two MPCs considered to belong to the same trajectory?
+2434::Which institution's colleagues did the authors thank for their support during the research?
+2434::What is the publication date of the paper cited as reference [1]?
+23::What causes wideband single carrier systems to require very complicated equalization and channel estimation schemes?
+23::Which laboratory at EPF Lausanne is associated with the OFDM project mentioned in the text?
+24::What does Orthogonal frequency division multiplexing (OFDM) convert a wideband channel into?
+24::Which two technical processes become straightforward for the narrowband channels generated by OFDM?
+84::Which emulated channel ID should be used to evaluate the implemented phase tracking method?
+84::According to the text, what two conditions should be compared when evaluating the number of successfully received OFDM symbols?
+499::In a single carrier system, how are the data symbols transmitted?
+499::What is the relationship between the whole available bandwidth B and the desired symbol rate R in a single carrier system?
+567::Why should the transmitter and receiver be built in parallel?
+567::What specific problem can the large dynamic range of OFDM pose?
+568::What specific problem can the large dynamic range of OFDM cause?
+568::To achieve the best results when transmitting an OFDM signal, what two conditions should be met regarding the signal's energy and amplitude?
+104::What must be estimated and corrected in the receiver to detect the transmitted data?
+104::Which specific systems are mentioned as examples of modern communication systems based on digital data transmission?
+109::Where does the examination of the receiver start?
+109::What components are added in each lab to adapt the receiver to more realistic channels?
+115::Which section of the MATLAB documentation is suggested for users who are unfamiliar with MATLAB?
+115::What is the specific URL provided in the text for accessing the official MATLAB documentation?
+121::What value is the variable pi predefined with?
+121::Which programming languages are mentioned to illustrate the usual meaning of most available operators?
+124::What does the prime ′ operator represent when applied to a complex-valued vector?
+124::What is the difference between the ′ and .′ transpose operators when applied to a vector a?
+131::What specific values for x and f are assigned in task A0T1?
+131::How does the requirement for the variable x differ between task A0T1 and task A0T2?
+162::What does the notation x ∼ N(µ, σ2) indicate about the random variable x?
+162::According to the text, what mathematical expression indicates that noise samples are uncorrelated?
+165::What is the formula for calculating the signal-to-noise ratio (SNR) in decibels according to the text?
+165::Under what specific condition does the SNR of the system equal 1/σ2 w?
+171::Where should the received symbols be plotted according to the text?
+171::What examples of channel impairments will the signals already contain in later chapters?
+177::What is the name of the function that implements the alternative image decoder based on lossy image compression?
+177::According to the hints, which MATLAB subwindow should be used to keep track of array sizes?
+179::What does placing a breakpoint at the end of a function allow you to do?
+179::After finding a mistake in your code, what should you verify to ensure the bug is fully resolved?
+182::Which MATLAB function should be used to export pictures instead of taking a screenshot?
+182::What are the specified requirements for axes and legends when creating a plot?
+231::What assumption is made regarding the energy of the preamble symbols p[i]?
+231::How is the vector representing the Np most recently received symbols at time instant n mathematically defined?
+234::What are the two hypotheses presented for the decision problem?
+234::What is the probability density function (PDF) of the complex Gaussian distribution as stated in the text?
+241::What does the PDF of rn depend on?
+241::How does the Generalized Likelihood Ratio Test (GLRT) handle unknown parameters?
+249::What does the abbreviation E represent in the provided text?
+249::What is the mathematical definition of the abbreviation c introduced for simplicity?
+250::What equation number is associated with the definition c = pHr for the output of the correlator filter?
+250::The derivative of which equation with respect to h is presented in the text?
+256::Under what condition does the denominator of LG equal zero?
+256::According to the text, when does equality hold in the Cauchy-Schwarz inequality applied to |c|2?
+189::What does Np represent in the context of the simplified correlator?
+189::How are white and black pixels stored as symbols in the given black and white bitmap file example?
+193::How does the central peak differ between the left and right figures?
+193::What characteristic of the sequence causes the terms in the correlation sum to cancel each other out in the right figure?
+200::What is a common way to generate PN sequences?
+200::How do the statistical properties of the LFSR output compare to those of a random sequence generated by flipping a fair coin?
+201::What information does the receiver need to reproduce the LFSR sequence?
+201::How do the statistical properties of the LFSR output compare to those of a random sequence generated by coin flips?
+203::What is the length of the preamble?
+203::In the described BPSK modulation, which symbol is bit 1 mapped to?
+206::What is the mathematical representation of the received signal given in the text?
+206::According to the text, what does the correlator do to the received signal?
+283::What oversampling factor is used in the lab?
+283::How is the sample stream converted back to the symbol rate?
+291::What is the main drawback of the ideal lowpass filter?
+291::What must be implemented when designing g[k] as a digital FIR filter before the impulse response can be considered zero?
+292::What needs to be implemented in large quantities before the impulse response of g[k] as a digital FIR filter can be considered zero?
+292::Why can the behavior of an ideal lowpass filter only be approximated?
+297::What does the parameter α represent and what does it determine?
+297::How does the bandwidth of the raised cosine (RC) filter compare to the bandwidth of an ideal lowpass filter?
+309::What is the oversampling factor (L) specified for the system model in task A3T1?
+309::According to the instructions, what parameter should be kept as a variable when configuring the receive filter?
+312::What type of symbols is the random bitstream converted to in step (b) of the baseband transmission system?
+312::To revert the upsampling process in the described BER measurement system, what specific operation and factor should be applied?
+321::What does the parameter ε denote in the timing offset model?
+321::According to the text, what is the mathematical expression for the matched filter output z(kTs) when a timing offset is included?
+323::What is the received sample equal to when the signal is sampled exactly at t = 0?
+323::How does the receiver's sampling time change when a timing error of ε = 0.1 occurs compared to the ideal sampling at t = 0?
+343::Why cannot Equation (4.6) be implemented in a real system?
+343::How frequently is the estimate ε̂[n] updated, and what data is used for its calculation?
+348::According to the text, what does coherence time measure?
+348::How is the estimation algorithm implemented regarding the received samples?
+356::What does gRC(t) represent in the received signal equation?
+356::What specific pulse shape is used for gRC(t) in the lab, and what are its stated mathematical properties?
+378::What value does the linear interpolator return for all x in the interval (0, 1)?
+378::How does the accuracy of the linear estimation compare between the intervals (0, 1) and (−1, 0)?
+392::What is the SNR value of the received QPSK symbols shown in the left plot?
+392::If a received symbol lies in the upper right quadrant of the complex plane, what bit sequence does the symbol demapper decide has been transmitted?
+394::What is the phase error value indicated in Figure 5.1(b)?
+394::What will happen to the bit error rate if the symbols in Figure 5.1(b) are demapped without correcting the phase offset?
+400::What is the standard deviation of the phase noise process illustrated in Figure 5.2?
+400::According to the text, under what condition does the phase drift become non-negligible, requiring the phase offset to be tracked?
+404::What is the value of σ∆θ for the typical phase noise process shown in Figure 5.2?
+404::According to the mathematical derivation provided, what is the final equivalent value of a[n]^4?
+407::What does the estimator explicitly ignore when operating on a symbol-by-symbol basis?
+407::Under what condition is the derived estimator approximately unbiased?
+409::Why is the approximation (a) valid for a high SNR?
+409::What two characteristics of the noise cause Equation (b) to hold?
+440::What term is used to describe the event when the channel coefficient h falls below a certain threshold?
+440::When the same data is sent over L independent channel realizations, what condition must be met for none of the copies to be received with proper signal strength?
+441::What is the approximate probability of successful transmission when the same data is sent over L independent channel realizations?
+441::What condition must be met for none of the transmitted copies to be received with proper signal strength?
+448::What is the mathematical expression for the equivalent channel gain (hequivalent) as defined in equation (6.7)?
+448::According to the derivation in equation (6.6), what does the matched filter output simplify to?
+450::How is the channel coefficient modeled in the provided text?
+450::What are the channel and antenna assumptions for the next exercise?
+451::How is the channel coefficient modeled in the text?
+451::In the assumed exaggerated case, how does the channel coefficient behave within a single frame compared to its behavior across different frames or antennas?
+454::What is the main objective of implementing the three receiver configurations?
+454::How does the signal processing approach of Maximum Ratio Combining differ from that of Antenna Select?
+460::What is the approximate frequency range of the human audible spectrum?
+460::What is the name of the parameter that describes the operating range of audio hardware and limits the usable range for acoustic transmissions?
+462::What is the approximate propagation speed of acoustic waves in air?
+462::How does the information provided by manufacturers differ between cheap and expensive audio equipment?
+470::Why must transmission be performed in the passband domain instead of the baseband domain?
+470::What three factors limit the range of possible values for the carrier frequency fc?
+474::By what means can the mentioned components be removed?
+474::What is the purpose of using uniform distributed random bits as information bits?
+487::What is the minimum number of errors required to consider a BER simulation result reliable?
+487::What action should be taken if there is too much interference from other groups?
+491::What type of scale must always be used for the bit error rate axis?
+491::What factor should determine whether to plot complex numbers as magnitude and phase, a scatter graph, or the other specified format?

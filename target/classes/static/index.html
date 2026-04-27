@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Engine · Team RAG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    /* === RESET & BASE === */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:          #fafaf7;
+      --bg-panel:    rgba(0,0,0,0.018);
+      --bg-input:    #ffffff;
+      --border:      rgba(0,0,0,0.08);
+      --border-hover:rgba(0,0,0,0.18);
+
+      --text-primary:  #2a2724;
+      --text-muted:    #7a7570;
+      --text-faint:    #b5b0aa;
+
+      --gold:         #a88849;
+      --gold-dim:     rgba(168, 136, 73, 0.18);
+      --gold-faint:   rgba(168, 136, 73, 0.08);
+      --teal:         #3d7570;
+      --teal-dim:     rgba(61, 117, 112, 0.14);
+      --teal-faint:   rgba(61, 117, 112, 0.06);
+      --red-dim:      rgba(190, 70, 60, 0.10);
+      --red:          #b5483b;
+      --green:        #3a8a5e;
+
+      --font-display: 'Cormorant', Georgia, serif;
+      --font-ui:      'IBM Plex Sans', sans-serif;
+      --font-mono:    'IBM Plex Mono', monospace;
+
+      --radius:     10px;
+      --radius-sm:  6px;
+      --radius-msg: 12px;
+    }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--text-primary);
+      font-family: var(--font-ui);
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* === ATMOSPHERIC BACKGROUND === */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 15% 20%, rgba(168,136,73,0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 60% at 85% 80%, rgba(61,117,112,0.05) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 50% 50%, rgba(0,0,0,0.015) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Subtle grid overlay */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* === APP LAYOUT === */
+    #app {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      grid-template-columns: 280px 1fr;
+      grid-template-areas:
+        "header header"
+        "sidebar  chat";
+      height: 100vh;
+      height: 100dvh;
+    }
+
+    /* === HEADER === */
+    #header {
+      grid-area: header;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 28px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(250,250,247,0.85);
+      backdrop-filter: blur(12px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 0.02em;
+      color: var(--text-primary);
+    }
+
+    .brand-name span {
+      color: var(--gold);
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 3px;
+    }
+
+    .header-status {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-weight: 300;
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 6px rgba(58,138,94,0.45);
+      animation: pulse 2.5s ease-in-out infinite;
+    }
+
+    .status-dot.idle { background: var(--text-faint); box-shadow: none; animation: none; }
+    .status-dot.loading { background: var(--gold); box-shadow: 0 0 6px rgba(168,136,73,0.55); }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    /* === SIDEBAR === */
+    #sidebar {
+      grid-area: sidebar;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border-right: 1px solid var(--border);
+      background: rgba(0,0,0,0.018);
+      overflow: hidden;
+    }
+
+    .sidebar-section {
+      padding: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Upload zone */
+    #drop-zone {
+      border: 1px dashed rgba(0,0,0,0.14);
+      border-radius: var(--radius);
+      padding: 24px 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      position: relative;
+      background: var(--bg-input);
+    }
+
+    #drop-zone:hover, #drop-zone.drag-over {
+      border-color: var(--gold);
+      background: var(--gold-faint);
+    }
+
+    #drop-zone input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+
+    .drop-icon {
+      font-size: 28px;
+      margin-bottom: 8px;
+      opacity: 0.5;
+    }
+
+    .drop-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .drop-text strong {
+      display: block;
+      color: var(--text-primary);
+      font-weight: 500;
+      font-size: 13px;
+      margin-bottom: 3px;
+    }
+
+    #file-name {
+      margin-top: 10px;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      color: var(--gold);
+      word-break: break-all;
+      min-height: 14px;
+    }
+
+    /* File queue list (multi-file upload) */
+    #file-list {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+    #file-list::-webkit-scrollbar { width: 3px; }
+    #file-list::-webkit-scrollbar-thumb { background: var(--text-faint); border-radius: 2px; }
+
+    .file-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 8px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      font-size: 11px;
+      font-family: var(--font-mono);
+      transition: all 0.2s;
+    }
+    .file-item .f-name {
+      flex: 1;
+      color: var(--text-primary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .file-item .f-status {
+      flex-shrink: 0;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+    }
+    .file-item .f-remove {
+      flex-shrink: 0;
+      cursor: pointer;
+      color: var(--text-faint);
+      font-size: 14px;
+      line-height: 1;
+      padding: 0 2px;
+      transition: color 0.15s;
+    }
+    .file-item .f-remove:hover { color: var(--red); }
+
+    .file-item.queued   { border-color: var(--border); }
+    .file-item.queued   .f-status { color: var(--text-muted); }
+    .file-item.active   { border-color: var(--gold); background: var(--gold-faint); }
+    .file-item.active   .f-status { color: var(--gold); }
+    .file-item.success  { border-color: rgba(58,138,94,0.3); background: rgba(58,138,94,0.06); }
+    .file-item.success  .f-status { color: var(--green); }
+    .file-item.failed   { border-color: rgba(190,70,60,0.3); background: var(--red-dim); }
+    .file-item.failed   .f-status { color: var(--red); }
+    .file-item.active .f-remove, .file-item.success .f-remove { display: none; }
+
+    .file-item .f-mini-spinner {
+      width: 10px;
+      height: 10px;
+      border: 1.5px solid rgba(168,136,73,0.2);
+      border-top-color: var(--gold);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    #upload-progress {
+      margin-top: 8px;
+      font-size: 10px;
+      font-family: var(--font-mono);
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      display: none;
+    }
+    #upload-progress.visible { display: block; }
+
+    /* Doc type selector */
+    .field-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    select, input[type="text"] {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      font-family: var(--font-ui);
+      font-size: 13px;
+      padding: 8px 10px;
+      outline: none;
+      transition: border-color 0.2s;
+      -webkit-appearance: none;
+    }
+
+    select:focus, input[type="text"]:focus {
+      border-color: var(--border-hover);
+    }
+
+    select option {
+      background: #ffffff;
+      color: var(--text-primary);
+    }
+
+    /* Upload button */
+    #upload-btn {
+      width: 100%;
+      padding: 9px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--gold);
+      background: var(--gold-faint);
+      color: var(--gold);
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      letter-spacing: 0.04em;
+    }
+
+    #upload-btn:hover:not(:disabled) {
+      background: var(--gold-dim);
+    }
+
+    #upload-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* Upload status */
+    #upload-status {
+      font-size: 12px;
+      font-family: var(--font-mono);
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s;
+    }
+
+    #upload-status.success { background: rgba(58,138,94,0.10); color: var(--green); }
+    #upload-status.error   { background: var(--red-dim); color: var(--red); }
+    #upload-status.loading { background: var(--gold-faint); color: var(--gold); }
+    #upload-status.hidden  { display: none; }
+
+    /* Sidebar info */
+    .sidebar-info {
+      padding: 16px 20px;
+      flex: 1;
+    }
+
+    .info-block {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+
+    .info-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-style: italic;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      padding: 4px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .info-item:first-of-type { border-top: none; }
+
+    .info-bullet {
+      color: var(--gold);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    /* === CHAT PANEL === */
+    #chat {
+      grid-area: chat;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Messages area */
+    #messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 28px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-behavior: smooth;
+    }
+
+    /* Custom scrollbar */
+    #messages::-webkit-scrollbar { width: 4px; }
+    #messages::-webkit-scrollbar-track { background: transparent; }
+    #messages::-webkit-scrollbar-thumb { background: var(--text-faint); border-radius: 2px; }
+    #messages::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+    /* Welcome state */
+    #welcome {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 20px;
+      padding: 40px;
+      opacity: 1;
+      transition: opacity 0.4s;
+    }
+
+    #welcome.hidden { display: none; }
+
+    .welcome-glyph {
+      font-family: var(--font-display);
+      font-size: 72px;
+      font-style: italic;
+      font-weight: 300;
+      color: var(--gold);
+      opacity: 0.5;
+      line-height: 1;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .welcome-title {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--text-primary);
+      letter-spacing: 0.02em;
+    }
+
+    .welcome-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      max-width: 400px;
+      line-height: 1.7;
+    }
+
+    .welcome-hints {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      max-width: 520px;
+      margin-top: 4px;
+    }
+
+    .hint-chip {
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 12px;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .hint-chip:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: var(--gold-faint);
+    }
+
+    /* Message bubbles */
+    .message {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      animation: msgIn 0.3s ease forwards;
+      max-width: 820px;
+    }
+
+    @keyframes msgIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .message.user { align-self: flex-end; }
+    .message.ai   { align-self: flex-start; }
+
+    .msg-meta {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-faint);
+      letter-spacing: 0.06em;
+      padding: 0 12px;
+    }
+
+    .message.user .msg-meta { text-align: right; color: rgba(168,136,73,0.65); }
+    .message.ai   .msg-meta { color: rgba(61,117,112,0.65); }
+
+    .msg-bubble {
+      padding: 12px 16px;
+      border-radius: var(--radius-msg);
+      font-size: 14px;
+      line-height: 1.75;
+      position: relative;
+    }
+
+    .message.user .msg-bubble {
+      background: var(--gold-faint);
+      border: 1px solid rgba(168,136,73,0.22);
+      border-bottom-right-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    .message.ai .msg-bubble {
+      background: var(--teal-faint);
+      border: 1px solid rgba(61,117,112,0.18);
+      border-bottom-left-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    /* Streaming cursor */
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      background: var(--teal);
+      margin-left: 2px;
+      vertical-align: text-bottom;
+      animation: blink 0.9s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* === INPUT AREA === */
+    #input-area {
+      border-top: 1px solid var(--border);
+      padding: 18px 36px 22px;
+      background: rgba(250,250,247,0.7);
+      backdrop-filter: blur(8px);
+    }
+
+    .input-row {
+      display: flex;
+      gap: 10px;
+      align-items: flex-end;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 10px 10px 16px;
+      transition: border-color 0.2s;
+    }
+
+    .input-row:focus-within {
+      border-color: var(--border-hover);
+    }
+
+    #query-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      font-family: var(--font-ui);
+      font-size: 14px;
+      line-height: 1.5;
+      resize: none;
+      outline: none;
+      max-height: 120px;
+      overflow-y: auto;
+    }
+
+    #query-input::placeholder {
+      color: var(--text-faint);
+    }
+
+    #query-input::-webkit-scrollbar { width: 3px; }
+    #query-input::-webkit-scrollbar-thumb { background: var(--text-faint); }
+
+    #send-btn {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: none;
+      background: var(--gold);
+      color: #ffffff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+      font-size: 16px;
+    }
+
+    #send-btn:hover:not(:disabled) {
+      background: #8e7239;
+      transform: scale(1.05);
+    }
+
+    #send-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    #send-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .input-hint {
+      margin-top: 7px;
+      font-size: 11px;
+      color: var(--text-faint);
+      font-family: var(--font-mono);
+      padding: 0 4px;
+    }
+
+    /* === LOADING SPINNER === */
+    .spinner {
+      width: 14px;
+      height: 14px;
+      border: 1.5px solid rgba(168,136,73,0.2);
+      border-top-color: var(--gold);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Thinking indicator (shown while model reasons inside <think> block) */
+    .thinking-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-family: var(--font-mono);
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+    .thinking-label .t-dot {
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: var(--teal);
+      animation: tdot 1.2s ease-in-out infinite;
+    }
+    .thinking-label .t-dot:nth-child(2) { animation-delay: 0.2s; }
+    .thinking-label .t-dot:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes tdot {
+      0%,100% { opacity: 0.2; transform: scale(0.8); }
+      50%      { opacity: 1;   transform: scale(1.2); }
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 768px) {
+      #app {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr;
+        grid-template-areas:
+          "header"
+          "sidebar"
+          "chat";
+      }
+
+      #sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        flex-direction: row;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        max-height: 200px;
+      }
+
+      .sidebar-section { min-width: 240px; }
+      .sidebar-info { display: none; }
+
+      #messages { padding: 20px 16px; }
+      #input-area { padding: 12px 16px 16px; }
+    }
+
+    /* === ENTRANCE ANIMATIONS === */
+    #header  { animation: fadeDown 0.5s ease 0.0s both; }
+    #sidebar { animation: fadeRight 0.5s ease 0.1s both; }
+    #chat    { animation: fadeUp 0.5s ease 0.2s both; }
+
+    @keyframes fadeDown  { from { opacity:0; transform:translateY(-10px); } to { opacity:1; transform:none; } }
+    @keyframes fadeRight { from { opacity:0; transform:translateX(-10px); } to { opacity:1; transform:none; } }
+    @keyframes fadeUp    { from { opacity:0; transform:translateY(10px);  } to { opacity:1; transform:none; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.1ms !important; }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+
+  <!-- ═══ HEADER ═══ -->
+  <header id="header">
+    <div class="brand">
+      <span class="brand-name">Knowledge <span>Engine</span></span>
+      <span class="brand-tag">RAG · HYBRID RETRIEVAL</span>
+    </div>
+    <div class="header-status">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Ready</span>
+    </div>
+  </header>
+
+  <!-- ═══ SIDEBAR ═══ -->
+  <aside id="sidebar">
+
+    <!-- Upload section -->
+    <div class="sidebar-section">
+      <div class="section-label">Upload Documents</div>
+
+      <div id="drop-zone">
+        <input type="file" id="file-input" accept=".pdf,.doc,.docx,.txt,.md" multiple />
+        <div class="drop-icon">⊕</div>
+        <div class="drop-text">
+          <strong>Choose or drop files</strong>
+          PDF · Word · TXT · MD · multi-select supported
+        </div>
+      </div>
+      <div id="file-list"></div>
+      <div id="upload-progress"></div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="field-row">
+        <label class="field-label">Document Type</label>
+        <select id="doc-type">
+          <option value="Technical">Technical Documentation</option>
+          <option value="Project">Project Documentation</option>
+          <option value="Specification">Specification</option>
+          <option value="Meeting Notes">Meeting Notes</option>
+          <option value="Research">Research Report</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <button id="upload-btn" disabled>Add to Knowledge Base</button>
+      <div id="upload-status" class="hidden"></div>
+    </div>
+
+    <!-- Info block -->
+    <div class="sidebar-info">
+      <div class="info-block">
+        <div class="info-title">How It Works</div>
+        <div class="info-item">
+          <span class="info-bullet">▸</span>
+          <span>Semantic chunking, then stored as vectors in Pinecone</span>
+        </div>
+        <div class="info-item">
+          <span class="info-bullet">▸</span>
+          <span>BM25 + vector hybrid retrieval at query time</span>
+        </div>
+        <div class="info-item">
+          <span class="info-bullet">▸</span>
+          <span>Retrieved context is fed into the LLM prompt</span>
+        </div>
+        <div class="info-item">
+          <span class="info-bullet">▸</span>
+          <span>Streaming output, token by token</span>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ═══ CHAT PANEL ═══ -->
+  <main id="chat">
+    <div id="messages">
+      <!-- Welcome state -->
+      <div id="welcome">
+        <div class="welcome-glyph">?</div>
+        <div class="welcome-title">Ask the knowledge base</div>
+        <div class="welcome-sub">Upload your documents, then query the team knowledge base with natural language. Answers are grounded in your files, not the model's memory.</div>
+        <div class="welcome-hints" id="hint-chips">
+          <span class="hint-chip" onclick="setQuery(this.textContent)">What is this document about?</span>
+          <span class="hint-chip" onclick="setQuery(this.textContent)">Summarize the key technical points</span>
+          <span class="hint-chip" onclick="setQuery(this.textContent)">What is the core RAG workflow?</span>
+          <span class="hint-chip" onclick="setQuery(this.textContent)">What should I pay attention to?</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Input area -->
+    <div id="input-area">
+      <div class="input-row">
+        <textarea
+          id="query-input"
+          rows="1"
+          placeholder="Type a question, press Enter to send…"
+        ></textarea>
+        <button id="send-btn" disabled title="Send">
+          <svg viewBox="0 0 16 16"><path d="M1.5 1.5l13 6.5-13 6.5V9.5l9-2-9-2V1.5z"/></svg>
+        </button>
+      </div>
+      <div class="input-hint">Enter to send · Shift+Enter for a new line · Answers come from the team knowledge base</div>
+    </div>
+  </main>
+
+</div>
+
+<script>
+  /* === STATE === */
+  const memoryId = Date.now(); // unique session id
+  // each item: { id, file, status: 'queued'|'active'|'success'|'failed', message }
+  let fileQueue = [];
+  let fileIdSeq = 0;
+  let isUploading = false;
+  let isStreaming = false;
+
+  /* === DOM REFS === */
+  const fileInput     = document.getElementById('file-input');
+  const dropZone      = document.getElementById('drop-zone');
+  const fileListEl    = document.getElementById('file-list');
+  const uploadProgEl  = document.getElementById('upload-progress');
+  const docTypeEl     = document.getElementById('doc-type');
+  const uploadBtn     = document.getElementById('upload-btn');
+  const uploadStatus  = document.getElementById('upload-status');
+  const messagesEl    = document.getElementById('messages');
+  const welcomeEl     = document.getElementById('welcome');
+  const queryInput    = document.getElementById('query-input');
+  const sendBtn       = document.getElementById('send-btn');
+  const statusDot     = document.getElementById('status-dot');
+  const statusText    = document.getElementById('status-text');
+
+  /* === STATUS INDICATOR === */
+  function setStatus(state, text) {
+    statusDot.className = 'status-dot ' + state;
+    statusText.textContent = text;
+  }
+
+  /* === FILE SELECTION (multi) === */
+  fileInput.addEventListener('change', e => {
+    addFilesToQueue(e.target.files);
+    // allow re-selecting the same file: clear so change fires again next time
+    fileInput.value = '';
+  });
+
+  dropZone.addEventListener('dragover', e => {
+    e.preventDefault();
+    dropZone.classList.add('drag-over');
+  });
+  dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag-over'));
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault();
+    dropZone.classList.remove('drag-over');
+    if (e.dataTransfer.files && e.dataTransfer.files.length) {
+      addFilesToQueue(e.dataTransfer.files);
+    }
+  });
+
+  /**
+   * Add files from a FileList / File[] into the queue (dedupe: same name + same size).
+   * Already-successful / failed entries remain on display; new picks only append new items.
+   */
+  function addFilesToQueue(fileList) {
+    const arr = Array.from(fileList || []);
+    let added = 0;
+    for (const f of arr) {
+      const dupe = fileQueue.some(item =>
+        item.file.name === f.name && item.file.size === f.size
+      );
+      if (dupe) continue;
+      fileQueue.push({
+        id: ++fileIdSeq,
+        file: f,
+        status: 'queued',
+        message: 'Queued'
+      });
+      added++;
+    }
+    if (added > 0) renderFileList();
+    updateUploadButton();
+    hideStatus();
+  }
+
+  function removeFromQueue(id) {
+    fileQueue = fileQueue.filter(item => item.id !== id);
+    renderFileList();
+    updateUploadButton();
+  }
+  // expose for inline onclick
+  window.removeFromQueue = removeFromQueue;
+
+  /** Render the file queue UI */
+  function renderFileList() {
+    fileListEl.innerHTML = '';
+    for (const item of fileQueue) {
+      const row = document.createElement('div');
+      row.className = 'file-item ' + item.status;
+
+      const name = document.createElement('span');
+      name.className = 'f-name';
+      name.title = item.file.name;
+      name.textContent = item.file.name;
+
+      const status = document.createElement('span');
+      status.className = 'f-status';
+      if (item.status === 'active') {
+        status.innerHTML = '<span class="f-mini-spinner"></span>';
+      } else if (item.status === 'success') {
+        status.textContent = '✓';
+      } else if (item.status === 'failed') {
+        status.textContent = '✗';
+        status.title = item.message || 'Failed';
+      } else {
+        status.textContent = 'Queued';
+      }
+
+      row.appendChild(name);
+      row.appendChild(status);
+
+      // only queued / failed entries show a remove button
+      if (item.status === 'queued' || item.status === 'failed') {
+        const remove = document.createElement('span');
+        remove.className = 'f-remove';
+        remove.textContent = '×';
+        remove.title = 'Remove from queue';
+        remove.onclick = (e) => {
+          e.stopPropagation();
+          removeFromQueue(item.id);
+        };
+        row.appendChild(remove);
+      }
+
+      fileListEl.appendChild(row);
+    }
+  }
+
+  function updateUploadButton() {
+    const pending = fileQueue.filter(i => i.status === 'queued').length;
+    if (isUploading) {
+      uploadBtn.disabled = true;
+      uploadBtn.textContent = `Importing…`;
+    } else if (pending === 0) {
+      uploadBtn.disabled = true;
+      uploadBtn.textContent = 'Add to Knowledge Base';
+    } else {
+      uploadBtn.disabled = false;
+      uploadBtn.textContent = pending === 1
+        ? 'Import 1 file'
+        : `Import ${pending} files`;
+    }
+  }
+
+  /* === UPLOAD (serial loop) === */
+  uploadBtn.addEventListener('click', async () => {
+    if (isUploading) return;
+    const pending = fileQueue.filter(i => i.status === 'queued');
+    if (pending.length === 0) return;
+
+    isUploading = true;
+    updateUploadButton();
+    setStatus('loading', 'Uploading');
+    hideStatus();
+    uploadProgEl.classList.add('visible');
+
+    let done = 0, ok = 0, fail = 0;
+    const total = pending.length;
+
+    for (const item of pending) {
+      done++;
+      uploadProgEl.textContent = `Progress ${done}/${total} · ${item.file.name}`;
+
+      item.status = 'active';
+      item.message = 'Uploading';
+      renderFileList();
+
+      const form = new FormData();
+      form.append('file', item.file);
+      form.append('docType', docTypeEl.value);
+
+      try {
+        const res = await fetch('/api/document/upload', { method: 'POST', body: form });
+        const text = await res.text();
+        // Backend returns a success phrase on success; on failure it returns
+        // a Chinese "文档处理失败..." / "文档文件..." string while still HTTP 200.
+        // Keep those checks to detect backend-reported failures.
+        const success = res.ok && text && !text.startsWith('文档处理失败')
+                        && !text.startsWith('文档文件');
+        if (success) {
+          item.status = 'success';
+          item.message = text || 'Imported successfully';
+          ok++;
+        } else {
+          item.status = 'failed';
+          item.message = text || ('HTTP ' + res.status);
+          fail++;
+        }
+      } catch (err) {
+        item.status = 'failed';
+        item.message = 'Network error: ' + err.message;
+        fail++;
+      }
+      renderFileList();
+    }
+
+    // summary after all are done
+    uploadProgEl.textContent = `Done · ${ok} succeeded / ${fail} failed (of ${total})`;
+    if (fail === 0) {
+      showStatus('success', `✓ All ${ok} file${ok === 1 ? '' : 's'} imported successfully`);
+      setStatus('', 'Ready');
+    } else if (ok === 0) {
+      showStatus('error', `✗ All ${fail} file${fail === 1 ? '' : 's'} failed to import`);
+      setStatus('idle', 'Error');
+    } else {
+      showStatus('success', `✓ ${ok} succeeded · ✗ ${fail} failed`);
+      setStatus('', 'Ready');
+    }
+
+    // enable chat
+    sendBtn.disabled = false;
+    queryInput.disabled = false;
+    queryInput.placeholder = 'Knowledge base ready. Type a question…';
+
+    isUploading = false;
+    updateUploadButton();
+  });
+
+  function showStatus(type, msg) {
+    uploadStatus.className = type;
+    uploadStatus.innerHTML = type === 'loading'
+      ? `<span class="spinner"></span><span>${msg}</span>`
+      : msg;
+  }
+
+  function hideStatus() {
+    uploadStatus.className = 'hidden';
+    uploadStatus.textContent = '';
+  }
+
+  // initial button text
+  updateUploadButton();
+
+  /* === CHAT INPUT === */
+  // Start with chat enabled (knowledge base may already have data)
+  sendBtn.disabled = false;
+  queryInput.disabled = false;
+
+  queryInput.addEventListener('input', () => {
+    // Auto-resize textarea
+    queryInput.style.height = 'auto';
+    queryInput.style.height = Math.min(queryInput.scrollHeight, 120) + 'px';
+  });
+
+  queryInput.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      if (!sendBtn.disabled) sendMessage();
+    }
+  });
+
+  sendBtn.addEventListener('click', sendMessage);
+
+  function setQuery(text) {
+    queryInput.value = text;
+    queryInput.focus();
+    queryInput.style.height = 'auto';
+    queryInput.style.height = queryInput.scrollHeight + 'px';
+  }
+
+  /* === SEND MESSAGE === */
+  async function sendMessage() {
+    const query = queryInput.value.trim();
+    if (!query || isStreaming) return;
+
+    isStreaming = true;
+    sendBtn.disabled = true;
+    queryInput.disabled = true;
+    setStatus('loading', 'Retrieving');
+
+    // Hide welcome
+    welcomeEl.classList.add('hidden');
+
+    // Add user message
+    appendMessage('user', query);
+
+    queryInput.value = '';
+    queryInput.style.height = 'auto';
+
+    // Add AI message placeholder
+    const aiEl = appendMessage('ai', '');
+    const bubble = aiEl.querySelector('.msg-bubble');
+
+    // Streaming cursor
+    const cursor = document.createElement('span');
+    cursor.className = 'cursor';
+    bubble.appendChild(cursor);
+
+    try {
+      const res = await fetch('/api/rag/qa', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, memoryId })
+      });
+
+      if (!res.ok) {
+        const errText = await res.text();
+        bubble.removeChild(cursor);
+        bubble.textContent = 'Request failed: ' + errText;
+        bubble.style.color = 'var(--red)';
+        finishStream();
+        return;
+      }
+
+      setStatus('loading', 'Generating');
+
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder('utf-8');
+      let sseBuffer = '';   // raw SSE line buffer
+      let rawBuffer = '';   // all accumulated tokens (including <think>)
+
+      // Render helper: filters <think>…</think>, shows thinking indicator
+      function renderBubble() {
+        const thinkEnd = rawBuffer.indexOf('</think>');
+        if (thinkEnd !== -1) {
+          // Thinking done — show only content after </think>
+          const finalText = rawBuffer.slice(thinkEnd + 8).replace(/^\s+/, '');
+          bubble.textContent = finalText;
+        } else if (rawBuffer.includes('<think>')) {
+          // Still inside thinking block
+          bubble.innerHTML =
+            '<span class="thinking-label">' +
+            '<span class="t-dot"></span><span class="t-dot"></span><span class="t-dot"></span>' +
+            '&nbsp;Thinking…</span>';
+        } else {
+          // No thinking tags at all
+          bubble.textContent = rawBuffer;
+        }
+        bubble.appendChild(cursor);
+        scrollToBottom();
+      }
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        sseBuffer += decoder.decode(value, { stream: true });
+        const lines = sseBuffer.split('\n');
+        sseBuffer = lines.pop(); // keep incomplete line
+
+        for (const line of lines) {
+          if (line.startsWith('data:')) {
+            const token = line.slice(5); // preserve original spacing
+            if (token && token.trim() !== '[DONE]') {
+              rawBuffer += token;
+              renderBubble();
+            }
+          }
+        }
+      }
+
+      // Flush any remaining SSE line
+      if (sseBuffer.startsWith('data:')) {
+        const token = sseBuffer.slice(5);
+        if (token && token.trim() !== '[DONE]') {
+          rawBuffer += token;
+        }
+      }
+
+      // Remove cursor and do final render
+      if (bubble.contains(cursor)) bubble.removeChild(cursor);
+      renderBubble(); // ensure final state is clean (no cursor)
+      if (bubble.contains(cursor)) bubble.removeChild(cursor);
+
+      if (!rawBuffer.trim()) {
+        bubble.textContent = '(No answer received. Please check that documents have been uploaded to the knowledge base.)';
+        bubble.style.color = 'var(--text-muted)';
+      }
+
+    } catch (err) {
+      if (bubble.contains(cursor)) bubble.removeChild(cursor);
+      bubble.textContent = 'Network error: ' + err.message;
+      bubble.style.color = 'var(--red)';
+    }
+
+    finishStream();
+  }
+
+  function finishStream() {
+    isStreaming = false;
+    sendBtn.disabled = false;
+    queryInput.disabled = false;
+    queryInput.focus();
+    setStatus('', 'Ready');
+    scrollToBottom();
+  }
+
+  /* === MESSAGE RENDERING === */
+  function appendMessage(role, text) {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'message ' + role;
+
+    const meta = document.createElement('div');
+    meta.className = 'msg-meta';
+    meta.textContent = role === 'user' ? 'You' : 'Knowledge Engine';
+
+    const bubble = document.createElement('div');
+    bubble.className = 'msg-bubble';
+    bubble.textContent = text;
+
+    wrapper.appendChild(meta);
+    wrapper.appendChild(bubble);
+    messagesEl.appendChild(wrapper);
+
+    scrollToBottom();
+    return wrapper;
+  }
+
+  function scrollToBottom() {
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+</script>
+</body>
+</html>

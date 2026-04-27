@@ -1,0 +1,1010 @@
+﻿id,doc_name,doc_type,content
+6563,13-17A_Novel_Power_Weighted_Multipath_Component_Clustering_Algorithm_Based_on_Spectral_Clustering.pdf,技术文档,"This paper presents a new algorithm based on spectral
+clustering in [18], which weights the power of MPC when
+generating similarity matrix.
+Spectral clustering algorithm evolves by the graph theory, the key idea is to establish an undirected graph between MPCs, use the weight of edges to represent the similarity between multipath components."
+6598,13-17A_Novel_Power_Weighted_Multipath_Component_Clustering_Algorithm_Based_on_Spectral_Clustering.pdf,技术文档,"(6) Clustering: we conduct the traditional Kmeans algorithm
+to cluster the eigenvectors corresponding to the K minimum
+eigenvalues to obtain the final result. The flow of the
+algorithm is shown in Algorithm 1.
+Algorithm 1 Proposed Clustering Algorithm 1: Input X={x1, x2, ..., xN} 2: Set the number of clusters divided to K 3: for i = 1; i < N ; i++ do 4: Normalize parameters AOA, AOD, delay 5: end for 6: for i = 1; i < N ; i++"
+6623,13-17A_Novel_Power_Weighted_Multipath_Component_Clustering_Algorithm_Based_on_Spectral_Clustering.pdf,技术文档,"2 3 4 5 6 7 8 9 10
+Number of Clusters
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+The Accuracy Image Varies with the Number of Clusters
+Fig. 5. Statistical graph of simulation results for different number of clusters
+and number of clusters.
+In addition, we also test the data measured in the hall environment at 11 GHz. The details of the data are shown in [20], and the original data is shown in Fig. 6."
+6648,13-17A_Novel_Power_Weighted_Multipath_Component_Clustering_Algorithm_Based_on_Spectral_Clustering.pdf,技术文档,"4182047, and the State Key Laboratory of Rail Traffic Control and Safety under Grant RCS2020ZT008.
+REFERENCES [1] R. He, B. Ai, A. F. Molisch, G. L. Stüber, Q. Li, Z. Zhong, and J. Yu, “Clustering enabled wireless channel modeling using big data algorithms,” IEEE Commun. Mag., vol. 56, no. 5, pp. 177-183, May 2018. [2] C. Huang, A. F. Molisch, R."
+6651,13-17A_Novel_Power_Weighted_Multipath_Component_Clustering_Algorithm_Based_on_Spectral_Clustering.pdf,技术文档,"Pedersen, “Channel Characterization for
+Wideband Large-Scale Antenna Systems Based on a Low-Complexity
+Maximum Likelihood Estimator,” IEEE Trans. Wireless Commun., vol. 17, no. 9, pp. 6018-6028, Sept. 2018. [4] X. Chen, S. Zhang, and Q.
+Li, “A review of mutual coupling in MIMO systems,” IEEE Access, vol. 6, pp. 24706 - 24719, 2018. [5] A. F. Molisch and F.Tufvesson, “Propagation channel models for next- generation wireless communications systems,” IEICE Trans. Commun., vol. 97, no."
+6664,13-17A_Novel_Power_Weighted_Multipath_Component_Clustering_Algorithm_Based_on_Spectral_Clustering.pdf,技术文档,"Nuutinen, J. Ylitalo, “A
+framework for automatic clustering of parametric MIMO channel data
+including path powers,” in Proc. IEEE VTC’06, 2006, pp. 1-5. [18] U. V. Luxburg, “A tutorial on spectral clustering[J],” Statistics and
+Computing, vol. 17, no.
+4, pp. 395-416, 2007. [19] R. He, O. Renaudin, V.M. Kolmonen, K. Haneda, Z. Zhong, B. Ai, Claude. Oestges, “A dynamic wideband directional channel model for vehicleto-vehicle communications,” IEEE Trans. Ind. Electron., vol. 62, no. 12, pp."
+6321,13An_Entropy-Based_Adaptive_DBSCAN_Clustering_Algorithm_and_Its_Application_in_THz_Wireless_Channels.pdf,技术文档,"(Corresponding author: Xi Liao.)
+Jiao Luo, Xi Liao, and Yang Wang are with the School of Commu- nication and Information Engineering, Chongqing University of Posts and Telecommunications, Chongqing 400065, China, and also with the Chongqing Key Laboratory of Complex Environmental"
+6328,13An_Entropy-Based_Adaptive_DBSCAN_Clustering_Algorithm_and_Its_Application_in_THz_Wireless_Channels.pdf,技术文档,"However,
+it is crucial to acknowledge that channel characteristics in the
+THz band may deviate from those observed in the millimeter-
+waveband.
+Due to the smaller wavelength and increased path loss, THz channels are more susceptible to the influence of scatterers and exhibit a distinct sparsity [2]."
+6376,13An_Entropy-Based_Adaptive_DBSCAN_Clustering_Algorithm_and_Its_Application_in_THz_Wireless_Channels.pdf,技术文档,"In DBSCAN, a randomly selected point is designated as a core
+point if at least Min Pts points fall within its neighborhood
+radius (eps), as illustrated in Fig. 1, where point A is identified
+as a core point.
+Points within the neighborhood radius of point A, that satisfy this condition are assigned the same label and form a cluster. However, using a larger eps value can lead to the merging of small clusters into larger ones, which can be limiting."
+6386,13An_Entropy-Based_Adaptive_DBSCAN_Clustering_Algorithm_and_Its_Application_in_THz_Wireless_Channels.pdf,技术文档,"After the
+above processing, we can map these three parameters to the
+range of [0,1].
+2) Calculating Entropy Values: For the j th parameter in the parameter set A = {τ, ϕ, θ, P}, the entropy values e j can be separately calculated by e j = − 1 ln(N ) N∑ i=1 ( ai j ln ( ai j )) (2) where ai j"
+6429,13An_Entropy-Based_Adaptive_DBSCAN_Clustering_Algorithm_and_Its_Application_in_THz_Wireless_Channels.pdf,技术文档,"obtained from the hallway scenario within the frequency range
+of 215–225 GHz. We conduct a thorough comparison and eval-
+uation of various algorithms, namely KPM, GMM, DBSCAN,
+SC, and our proposed algorithm.
+Additionally, we delve into a thorough investigation of the channel characteristics within each cluster, focusing on both LoS and NLoS scenarios."
+6476,13An_Entropy-Based_Adaptive_DBSCAN_Clustering_Algorithm_and_Its_Application_in_THz_Wireless_Channels.pdf,技术文档,"Figs. 6 and 7 depict the CH and SI indices of the KPM,
+GMM, DBSCAN, SC, and proposed algorithms in both the
+LoS and NLoS case.
+In the LoS case, the presence of a confined environment around the corridor leads to a relatively dense cluster distribution with small intercluster distances."
+6196,15A_Novel_Geometry-Based_Spatio-Temporal_Cluster_Tracking_Algorithm.pdf,技术文档,"parameters in space.
+However, the most effective clustering methods such as the K-Power-Means (KPM) [1], Density-Based Spatial Clustering of Applications with Noise (DBSCAN) [2] and Kernel Power Density (KPD) [3] only process independent snapshots, and they can hardly describe"
+6208,15A_Novel_Geometry-Based_Spatio-Temporal_Cluster_Tracking_Algorithm.pdf,技术文档,"method of multipath component distance (MCD) threshold selection is improved, and the statistical characteristics, es- pecially the cumulative distribution function (CDF), are used for adaptive threshold selection.
+In addition, we also make some improvements in the definition of cluster centroids and tracking evaluation to make the process more adequate for the non-convexity of the STCs. The rest of this paper is structured as follows: Sect."
+6243,15A_Novel_Geometry-Based_Spatio-Temporal_Cluster_Tracking_Algorithm.pdf,技术文档,"power MPC belonging to the STC being processed in the new reference snapshot and add it to the reference MPC set; 20: Mref ←Mref \ {mn′,i′ , n ′ ≤ nref − T3}; 21: break; 22: end if 23: end for 24: if n = nref + T2 then 25: Select the MPC with the highest
+power among the MPCs with the minimum snapshot index belonging toM, update nref and iref ; 26: C ← C ∪ {CnSTC }; 27: nSTC ← nSTC + 1; 28: CnSTC ← ∅; 29: end if 30: end while On the basis of the Sects.
+II-B, II-C, II-D, the pseudo-code of the proposed algorithm is given in Algorithm 1, in which T3 represents the time range of the MPCs included in the reference MPC calculation during the loop. III."
+6255,15A_Novel_Geometry-Based_Spatio-Temporal_Cluster_Tracking_Algorithm.pdf,技术文档,"By manual comparison with the real environment, we judge that the STCs in the near area (within 10 m) correspond to the green belt and guardrails, while the part with large geometric expansion in the far area (around 30 m along the X axis) corresponds to
+some continuous set of buildings ."
+6262,15A_Novel_Geometry-Based_Spatio-Temporal_Cluster_Tracking_Algorithm.pdf,技术文档,"1. Exemplary STC tracking results. Six exemplary STCs with different colors are marked by arrows against a constellation background. Each point in
+the background represents one IMPC, and its color represents the relative power. (a) Delay vs. time.
+(b) Doppler Freq. vs. time. (c) AoA vs. time. (d) EoA vs. time. Fig. 2. The STC tracking results mapped to 3D space."
+6300,15A_Novel_Geometry-Based_Spatio-Temporal_Cluster_Tracking_Algorithm.pdf,技术文档,"He, B. Ai, and Z. Zhong,
+“Trajectory-joint clustering algorithm for time-varying channel model-
+ing,” IEEE Trans. Veh. Technol., vol. 69, no. 1, pp. 1041–1045, 2020. [11] X. Cai, X. Yin, X.
+Cheng, and A. Prez Yuste, “An empirical random- cluster model for subway channels based on passive measurements in umts,” IEEE Trans. Commun., vol. 64, no. 8, pp. 3563–3575, 2016."
+8092,16Millimeter_Channel_Clustering_by_Self-Organizing_Maps_With_Time-Varying_Topological_Structure.pdf,技术文档,"The input data are automatically organized
+into a meaningful 2-D order, in which the similar samples are
+closer to each other in the grid. The SOM algorithm can be
+briefly summarized as follows. 1) Initialize the weight vector and SOM topology.
+2) For each input data xi , calculate its similarity with neurons in the competition layer to find the winner neuron according to (3), which is referred to as the best matching units (BMUs) ∀ j, ‖xi −wc(u)‖ ≤ ∥∥xi −w j (u) ∥∥ (3) where u is the index"
+8096,16Millimeter_Channel_Clustering_by_Self-Organizing_Maps_With_Time-Varying_Topological_Structure.pdf,技术文档,"3) For each BMU, find the neighboring neurons according to the neuron locations on the SOM topology grid and neighborhood radius, where the neighborhood radius determines how many neighborhood neurons will be updated and usually takes the values within [0,
+1, 2]."
+8247,16Millimeter_Channel_Clustering_by_Self-Organizing_Maps_With_Time-Varying_Topological_Structure.pdf,技术文档,"To further analyze the validity of the proposed
+Gaussian–Sinc function, we use the Gaussian function
+and Sinc function to cluster MPCs separately using the
+measured channels. Fig. 10 shows the clustering results with
+different neighborhood functions.
+In Fig. 10(a), the MPCs circled by solid line ellipses are over-aggregated, as the Gaussian function always causes a positive competition impact on the estimated neurons."
+8272,16Millimeter_Channel_Clustering_by_Self-Organizing_Maps_With_Time-Varying_Topological_Structure.pdf,技术文档,"He et al., “A kernel-power-density-based algorithm for channel
+multipath components clustering,” IEEE Trans. Wireless Commun.,
+vol. 16, no. 11, pp. 7138–7151, Nov. 2017. [11] T. Kohonen, “The self-organizing maps,” Proc. IEEE, vol. 78, no. 9,
+pp.
+1461–1480, Sep. 1990. [12] T. Kohonen and T. Honkela, “Kohonen network,” Scholarpedia, vol. 2, no. 1, p. 1568, 2007. [13] H. Yin, “The self-organizing maps: Background, theories, extensions and applications,” in Computational Intelligence: A Compendium."
+8299,16Millimeter_Channel_Clustering_by_Self-Organizing_Maps_With_Time-Varying_Topological_Structure.pdf,技术文档,"degrees from the Helsinki University of
+Technology (TKK), Espoo, Finland, in 2003 and
+2011, respectively. From 1992 to 1998, she was a Research Engineer
+with the China Research Institute of Radiowave
+Propagation, Xinxiang, China.
+From 2001 to 2011, she was a Research Engineer with the Radio Laboratory (Department of Radio Science and Engineering since the beginning of 2008), TKK. She is currently an Associate Professor with North China Electric Power University, Beijing, China."
+8302,16Millimeter_Channel_Clustering_by_Self-Organizing_Maps_With_Time-Varying_Topological_Structure.pdf,技术文档,"Dr. Geng was a recipient of the IEEE Vehicular Technology Society (VTS)
+Neal Shepherd Memorial Best Propagation Paper Award in 2014. Authorized licensed use limited to: TONGJI UNIVERSITY. Downloaded on June 29,2025 at 08:51:10 UTC from IEEE Xplore.
+Restrictions apply. 1746 IEEE TRANSACTIONS ON ANTENNAS AND PROPAGATION, VOL. 71, NO. 2, FEBRUARY 2023 Zihao Fu received the B.Sc. degree from North China Electric Power University, Beijing, China, in 2018, where he is currently pursuing the M.Sc."
+6043,21Multipath_Cluster_Analysis_for_Device-to-Device_Terahertz_Outdoor_Measurements.pdf,技术文档,"Our main contributions in this paper are: (i) we demon- strate the limitations of KPD in analyzing our real-world outdoor device-to-device (D2D)3 measurement campaigns at 145 GHz; (ii) we develop a new algorithm, multi-level KPD, that overcomes these
+limitations; and (iii) we use our new algorithm to analyze the cluster statistics, in particular the number of clusters, cluster delay spread (DS), and cluster angular spread (AS), of our measurements."
+6094,21Multipath_Cluster_Analysis_for_Device-to-Device_Terahertz_Outdoor_Measurements.pdf,技术文档,"Therefore, the key points
+are automatically initialized as centroids, after which all the
+points are assigned to one of the key points with the maximal
+MPC density. Lastly, all the possible connections between each pair of
+clusters are explored.
+If one of the connections between two clusters, measured by the relative density, is greater than a pre-defined threshold, then the clusters can be merged to form a bigger cluster due to the strong connectivity."
+6101,21Multipath_Cluster_Analysis_for_Device-to-Device_Terahertz_Outdoor_Measurements.pdf,技术文档,"distribution.
+However, for the intra-cluster power spectra of the cluster extracted by KPD, Fig. 2 shows multiple peaks in both delay and DoD domain. This, in turn, indicates the presence of multiple clusters, confirming the impression from visual inspection of Fig."
+6113,21Multipath_Cluster_Analysis_for_Device-to-Device_Terahertz_Outdoor_Measurements.pdf,技术文档,"At
+different levels of the KPD implementation, the values of the
+nearest neighbors used in computing densities, K, may shrink
+to improve the detectability for smaller clusters.
+Firstly, all the extracted taps are fed into KPD methods to cluster into well-separated clusters with the empirical selection K = √ M/2, where M is the total number of extracted MPC taps."
+6127,21Multipath_Cluster_Analysis_for_Device-to-Device_Terahertz_Outdoor_Measurements.pdf,技术文档,"As measurements do not provide a “ground truth” to allow
+quantitative assessment of KPD versus multi-level KPD, we
+further conduct a set of comparison experiments on 4410
+different synthetic channels.
+There are two fixed clusters existing in the channel, whose centroids are at 10-th delay bin and 0 deg in the azimuth, denoted by (10, 0◦), and (30, 300◦), respectively, with random disturbance around them."
+6133,21Multipath_Cluster_Analysis_for_Device-to-Device_Terahertz_Outdoor_Measurements.pdf,技术文档,"With the same MPC tap extraction
+procedure mentioned in Sec II C, the experiments are used to
+compare the detectability of clustering methods with different
+parametric separations. In Fig. 4, the clustering from different methods are shown.
+The blue dots stand for the cases when three clusters are properly detected."
+5131,22An_Improved_KPD_Algorithm_for_Clustering_of_Wireless_Channel_Multipath_Components.pdf,技术文档,"Lijian Xin and Chen Huang are with the Purple Mountain Laborato-
+ries, Nanjing 211111, China (e-mail: xinlijian@pmlabs.com.cn; huangchen@
+pmlabs.com.cn).
+Cheng-Xiang Wang and Jie Huang are with the National Mobile Commu- nications Research Laboratory, School of Information Science and Engineer- ing, Southeast University, Nanjing 211189, China, and also with the Purple Mountain Laboratories, Nanjing 211111,"
+5236,22An_Improved_KPD_Algorithm_for_Clustering_of_Wireless_Channel_Multipath_Components.pdf,技术文档,"Downloaded on June 29,2025 at 08:12:47 UTC from IEEE Xplore. Restrictions apply. 6068 IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY, VOL. 74, NO.
+4, APRIL 2025 distance from the MPC xi to K nearest MPCs with higher densities if ρ∗xj = 1. In addition, if the MPC xi has the highest density than those of itsK nearest MPCs, ρ∗xj = 1, δxi represents the maximum distance between the MPC xi and any other"
+5243,22An_Improved_KPD_Algorithm_for_Clustering_of_Wireless_Channel_Multipath_Components.pdf,技术文档,"Firstly, all MPCs are sorted accord-
+ing to the obtained γxi
+. Then, the slopes between two
+consecutive MPCs are calculated. Preliminarily, the key
+MPCs are selected based on γxi
+being larger than that with
+the maximum slope.
+It is worth noting that, the key MPCs identified usually include the MPCs with γxi = 1 and other MPCs with higher γ, as γxi = 1 is not used as the basis for selecting key MPCs, which are usually affected by the user-specified parameter K."
+5279,22An_Improved_KPD_Algorithm_for_Clustering_of_Wireless_Channel_Multipath_Components.pdf,技术文档,",ΦT
+existing KPD algorithm is also evaluated and compared with the
+improved method as benchmark.
+Similar to [25] and [41], the F measure and the silhouette coefficient S are implemented to evaluate the compactness and the separation of the clustering results."
+5304,22An_Improved_KPD_Algorithm_for_Clustering_of_Wireless_Channel_Multipath_Components.pdf,技术文档,"The F measure and the
+silhouette coefficient S do not change with the increase of K,
+which indicates that the method is robust to the user-specified
+parameterK.
+The reason for this is that the two-stage clustering is implemented and the number of the key MPCs is usually larger than that of actual cluster centroids, as γ = 1 is not used Authorized licensed use limited to: TONGJI UNIVERSITY."
+5402,22An_Improved_KPD_Algorithm_for_Clustering_of_Wireless_Channel_Multipath_Components.pdf,技术文档,"Huang et al., “Artificial intelligence enabled radio propagation for
+communications-part I: Channel characterization and antenna-channel op-
+timization,” IEEE Trans. Antennas Propag., vol. 70, no. 6, pp. 3939–3954,
+Jun. 2022. [27] C.
+Huang et al., “Artificial intelligence enabled radio propagation for
+communications-part II: Scenario identification and channel modeling,”
+IEEE Trans. Antennas Propag., vol. 70, no. 6, pp. 3955–3969, Jun. 2022. [28] K.
+Haneda et al., “Measurement-based analysis of spatial degrees of free- dom in multipath propagation channels,” IEEE Trans. Antennas Propag., vol. 61, no. 2, pp. 890–900, Feb. 2013. [29] C.-X. Wang, Z. Lv, Y. Chen, and H."
+5596,25A_Novel_Wireless_Channel_Clustering_Algorithm_Based_on_Robust_Mean-Shift.pdf,技术文档,"Additionally, clustering based on power
+spectrum has not been thoroughly researched.
+In this paper, we propose a unified clustering method named power-weighted nearest-neighbor robust mean-shift (MP-NN-RMS) algorithm, which is a kernel density estimation (KDE)-based method."
+5618,25A_Novel_Wireless_Channel_Clustering_Algorithm_Based_on_Robust_Mean-Shift.pdf,技术文档,"Furthermore,
+in future B5G/6G communication systems, accurate cluster-
+based channel characterization exceeds the field of traditional
+communication.
+It provides critical technical support for characterizing the geometric and kinematic properties of environmental elements [27]."
+5796,25A_Novel_Wireless_Channel_Clustering_Algorithm_Based_on_Robust_Mean-Shift.pdf,技术文档,"Output: Clustering labels: L(X ); Number of clusters: Nc;
+Cluster centroids: C.
+1) Initialize Y(0) = {y(0) m } = {xm}, m = 1, 2, . . . , N ; {y(1) m } = {y(0) m }, t = 1; 2) Core Loop while t = 1 or MCD(y(t) m ,y(t−1) m ) > dmin do for m = 1 to"
+5822,25A_Novel_Wireless_Channel_Clustering_Algorithm_Based_on_Robust_Mean-Shift.pdf,技术文档,"CDFs of the F-measure obtained by the proposed algorithm, as well
+as the KPM and DBSCAN algorithms, using the proposed and traditional
+MCD. powerful for clustering both power spectrum and MPCs,
+compared to other conventional methods.
+Both the recognition rate Rrec for PAS and F-measure for MPCs are superior when using the proposed MP-NN-RMS algorithm."
+5907,25A_Novel_Wireless_Channel_Clustering_Algorithm_Based_on_Robust_Mean-Shift.pdf,技术文档,"5224 IEEE TRANSACTIONS ON WIRELESS COMMUNICATIONS, VOL. 24, NO. 6, JUNE 2025
+when there are clusters close to each other. Additionally, the
+abnormal high values of SC with K being equal to one
+are caused by the calculation of SC.
+When the samples are separated into excessively small clusters with only several points per cluster, the SC will become large with no practical significance. In future research, adaptive parameter selection for K can be further investigated. V."
+5942,25A_Novel_Wireless_Channel_Clustering_Algorithm_Based_on_Robust_Mean-Shift.pdf,技术文档,"Yu,
+“Measurement-based 3D channel modeling with cluster-of-scatterers
+estimated under spherical-wave assumption,” IEEE Trans. Wireless
+Commun., vol. 22, no. 9, pp. 5828–5843, Sep. 2023. [6] C. Wang, J. Zhang, and F.
+Tufvesson, “Random cluster number feature and cluster characteristics of indoor measurement at 28 GHz,” IEEE Antennas Wireless Propag. Lett., vol. 17, pp. 1881–1884, Oct. 2018."
+5528,28A_Novel_Tracking-Based_Multipath_Component_Clustering_Algorithm.pdf,技术文档,"By conducted K–M al-
+gorithm, the best solution P ∗ in (2) can be obtained, which
+indicates the most possible trajectories of MPCs in successive
+snapshots. B.
+Tracking-Based MPCs Clustering Algorithm As discussed before, the moving probability of each MPC can be obtained through the proposed tracking process."
+5531,28A_Novel_Tracking-Based_Multipath_Component_Clustering_Algorithm.pdf,技术文档,"For MPC Ax in snapshot Si , the moving probabilities to the MPCs in snapshot Si+1 reflect the similarity of these MPCs in Si+1 , e.g., if P (Ax,By1 ) and P (Ax,By2 ) are greater than the threshold PT, it implies that the MPCs By1 and By2 are fairly similar
+and belong to the same one cluster."
+5555,28A_Novel_Tracking-Based_Multipath_Component_Clustering_Algorithm.pdf,技术文档,"3(b), a low PT, which is set to 0.65, leads to some
+over-merged clusters, especially for clusters 2 and 3 in the red
+circle.
+In order to find an appropriate PT, the proposed algo- rithm with different PT setting is validated by the F-measure [19] through 500 times simulations. Note that the scenario that Authorized licensed use limited to: TONGJI UNIVERSITY."
+5564,28A_Novel_Tracking-Based_Multipath_Component_Clustering_Algorithm.pdf,技术文档,"5(a)–(d) shows the results of clustering algorithm for the
+channel with five clusters and 20 MPCs in each cluster, and
+Fig.
+5(e)–(h) shows the results for the channel with eight cluster
+and 20 MPCs in each cluster, where four successive snapshots
+are considered in both two scenarios. We mark different clus-
+ters with different colors.
+As we can see, even in the complex scenario with more than 100 MPCs, the proposed algorithm can still recognize clusters correctly. In Fig. 5(a), clusters 2 and 3 are close to each other, but in Fig."
+5567,28A_Novel_Tracking-Based_Multipath_Component_Clustering_Algorithm.pdf,技术文档,"This is because the similarities of power are also
+considered in tracking process, which enhances the accuracy of
+the tracking algorithm. Fig. 5.
+Performance of the clustering algorithm for the time-variant channel in snapshots 1, 2, 3, and 4. (a)–(d) Clustering results for the channel with 5 clusters and 20 MPCs in each cluster."
+5577,28A_Novel_Tracking-Based_Multipath_Component_Clustering_Algorithm.pdf,技术文档,"Molisch, “A
+measurement-based statistical model for industrial ultra-wideband chan-
+nels,” IEEE Trans. Wirel. Commun., vol. 6, no. 8, pp. 3028–3037,
+Aug. 2007. [6] R.
+He et al., “On the clustering of radio channel impulse responses using sparsity-based methods,” IEEE Trans. Antennas Propag., vol. 64, no. 6, pp. 2465–2474, Jun. 2016. [7] R."
+4172,36-8Multipath_Clustering_and_Cluster_Tracking_for_Geometry-Based_Stochastic_Channel_Modeling.pdf,技术文档,"In Section IV,
+the clustering, cluster interpretation, and algorithm assessment
+in terms of channel eigenvalues and FLOPS results are pre-
+sented. Finally, this paper is concluded in Section V. II.
+PROPOSED METHOD In the proposed method as shown in Fig. 1, MBRT [6] is used to estimate the SPs from the building layout map and parameter estimated from SAGE, which are AoA, AoD, and DT."
+4232,36-8Multipath_Clustering_and_Cluster_Tracking_for_Geometry-Based_Stochastic_Channel_Modeling.pdf,技术文档,"Authorized licensed use limited to: EPFL LAUSANNE. Downloaded on December 17,2025 at 09:27:46 UTC from IEEE Xplore. Restrictions apply. 6020 IEEE TRANSACTIONS ON ANTENNAS AND PROPAGATION, VOL. 65, NO.
+11, NOVEMBER 2017 Algorithm 1 Cluster Centroids Initialization 1. Set variable m to zero, which is the counter variable to determine the minimum number of clusters m ← 0 for n = 1 to ∣ ∣C(s−1) ∣ ∣ do a."
+4331,36-8Multipath_Clustering_and_Cluster_Tracking_for_Geometry-Based_Stochastic_Channel_Modeling.pdf,技术文档,"One possible explanation is
+that some clusters from those methods might be a mixture
+of several strong MPCs scattered from different IOs.
+This indicates that those clusters have very high powers, angular spreads, and delay spreads, with centroid locations not corre- sponding to any IOs."
+4360,36-8Multipath_Clustering_and_Cluster_Tracking_for_Geometry-Based_Stochastic_Channel_Modeling.pdf,技术文档,"Furthermore, both SB and DB clusters
+usually have small spreads except those interacting with large
+objects or scattered from IOs close to the Tx or Rx.
+The com- parison of median eigenvalues of the channel reconstructed from the proposed and KPM clustering results showed that the channels from KPM overestimated the eigenvalues."
+4415,36-8Multipath_Clustering_and_Cluster_Tracking_for_Geometry-Based_Stochastic_Channel_Modeling.pdf,技术文档,"In 2007, he was an Assistant Professor with the
+Tokyo Institute of Technology, Tokyo, Japan, and
+a Visiting Scholar with the Georgia Institute of
+Technology, Atlanta, GA, USA, in 2010.
+In 2014, he joined the Graduate School of Engineering, Niigata University, Niigata, Japan, as an Associate Professor."
+4419,36-8Multipath_Clustering_and_Cluster_Tracking_for_Geometry-Based_Stochastic_Channel_Modeling.pdf,技术文档,"Lawrence Materum (S’01–M’09) received the B.S. (with Hons.) degree in electronics and commu- nication engineering from the Mapúa Institute of Technology, Manila, Philippines, the M.S. degree in electrical engineering with a major in comput- ers and
+communications from the University of the Philippines Diliman, Quezon City, Philippines, and the Ph.D."
+4579,38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Multipath_Component_Tracking_Algorithm.pdf,技术文档,"Therefore, we can utilize the relevant tools
+in the field of MOT to achieve MPC tracking, which is given
+in Sec. IV. IV.
+PROPOSED NEURAL NETWORK FOR MPC TRACKING Recently, neural networks (e.g., TrackFormer [9]) have been widely used in the field of MOT to capture the long- term dependency of moving objects, which can significantly improve the match accuracy."
+4580,38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Multipath_Component_Tracking_Algorithm.pdf,技术文档,"PROPOSED NEURAL NETWORK FOR MPC TRACKING
+Recently, neural networks (e.g., TrackFormer [9]) have
+been widely used in the field of MOT to capture the long-
+term dependency of moving objects, which can significantly
+improve the match accuracy.
+Thus, neural network MPCTNet is proposed to track the MPCs in this section. The network Authorized licensed use limited to: EPFL LAUSANNE. Downloaded on December 17,2025 at 09:37:05 UTC from IEEE Xplore. Restrictions apply. Fig."
+4602,38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Multipath_Component_Tracking_Algorithm.pdf,技术文档,"In the evolution training stage, the LSTM network in the
+evolution module and the MLP decoder fw in the match
+module.
+The goal of evolution training stage is to learn the temporal evolution in VUP series and provides a good Authorized licensed use limited to: EPFL LAUSANNE. Downloaded on December 17,2025 at 09:37:05 UTC from IEEE Xplore. Restrictions apply."
+4606,38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Multipath_Component_Tracking_Algorithm.pdf,技术文档,"4: Structure of Proposed MPCTNet
+sig sig tanh
+sig ×
+×
+×
++
+tanh
+𝐱𝐱(𝑡𝑡)
+𝐜𝐜(𝑡𝑡−1)
+𝐡𝐡(𝑡𝑡−1)
+𝐡𝐡(𝑡𝑡)
+𝐡𝐡(𝑡𝑡)
+𝐜𝐜(𝑡𝑡)
+Fig. 5: Computation flow in LSTM
+parameter initialization for the following match training stage.
+Note that the labels for all estimated MPC at each snapshot can be obtained in the training dataset. Therefore, we first input the VUP traces that have already been correctly tracked into LSTM and collect the output after the MLP decoder fw."
+4636,38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Multipath_Component_Tracking_Algorithm.pdf,技术文档,"Tufvesson, “On mm-wave
+multipath clustering and channel modeling,” IEEE Transactions on
+Antennas and Propagation, vol. 62, no. 3, pp. 1445–1455, Mar. 2014. [6] C. Huang, A. F. Molisch, Y.-A. Geng, R. He, B. Ai, and Z.
+Zhong, “Trajectory-joint clustering algorithm for time-varying channel model- ing,” IEEE Transactions on Vehicular Technology, vol. 69, no. 1, pp. 1041–1045, Jan. 2020. [7] C. Huang, R. He, Z. Zhong, Y.-A. Geng, Q. Li, and Z."
+4643,38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Multipath_Component_Tracking_Algorithm.pdf,技术文档,"Ai, “An ESPRIT-based
+supervised channel estimation method using tensor train decomposition
+for mmwave 3-D MIMO-OFDM systems,” IEEE Transactions on Signal
+Processing, vol. 71, pp. 555–570, Feb. 2023.
+[13] A. Alkhateeb, “DeepMIMO: A generic deep learning dataset for mil- limeter wave and massive MIMO applications,” in Proc. Inf. Theory Appl. Workshop (ITA), San Diego, CA, USA, Feb. 2019, pp. 1–8. [14] D. P."
+4657,39Tracking_based_Multipath_Clustering_in_Vehicle-to-Infrastructure_Channels.pdf,技术文档,"A widely accepted approach is the double directional channel model (as used in standard wireless channel models [1], [2], [3]), where multipath propagation is modeled with parameters such as delay and direction of arrival/departure (direction is composed
+of azimuth and elevation)."
+4683,39Tracking_based_Multipath_Clustering_in_Vehicle-to-Infrastructure_Channels.pdf,技术文档,"This is shown in figure (c) where
+the density peak at the cluster position is significantly
+reduced. Additionally, the next cluster centroid with the
+highest value is marked in green. C.
+Tracked Subtractive Using a tracking algorithm during the clustering pro- cess provides two major benefits."
+4702,39Tracking_based_Multipath_Clustering_in_Vehicle-to-Infrastructure_Channels.pdf,技术文档,"This matching is quite obvious for
+snapshot n+1 since each prediction is located close to its
+MPC (). However, a simple distance based matching
+would fail for snapshot n+2 () since the MPC from
+track 1 is closer to the prediction of track 2.
+This would result in loosing one track. τ n n+1 n+2 (×,–) MPC/Track (◦,- -) Prediction Θ (n+1|n) 2 Θ (n+1|n) 1 Θ (n+2|n+1) 2 Θ (n+2|n+1) 1 Figure 2: Exemplary Matching Challenge."
+4714,39Tracking_based_Multipath_Clustering_in_Vehicle-to-Infrastructure_Channels.pdf,技术文档,"The measurement data was processed using the RI-
+MAX high resolution parameter estimator [23] to obtain
+parameters of the individual MPCs.
+Due to the antenna arrays used, both azimuth and elevation angles can be provided for both the transmitter and receiver side. Furthermore, the delay and complex polarimetric path weights were determined."
+4745,39Tracking_based_Multipath_Clustering_in_Vehicle-to-Infrastructure_Channels.pdf,技术文档,"A detailed
+separation into LOS and NLOS parameters is beyond the scope of this
+publication and will be covered in future contributions. 71
+Authorized licensed use limited to: EPFL LAUSANNE.
+Downloaded on December 17,2025 at 09:38:56 UTC from IEEE Xplore. Restrictions apply. Table I: Mean | STD vs. 3GPP UMa NLOS [1]. #Snaps #Cl."
+4764,39Tracking_based_Multipath_Clustering_in_Vehicle-to-Infrastructure_Channels.pdf,技术文档,"7138–7151, Nov
+2017. [13] J. Poutanen, F. Tufvesson, K. Haneda, V. Kolmonen, and
+P. Vainikainen, “Multi-link mimo channel modeling using
+geometry-based approach,” Antennas and Propagation, IEEE
+Transactions on, vol. 60, no. 2, pp. 587–596, 2012.
+[14] N. Czink, R. Tian, S. Wyne, F. Tufvesson, J. P. Nuutinen, J. Ylitalo, E. Bonek, and A. Molisch, “Tracking Time-Variant Cluster Parameters in MIMO Channel Measurements,” in Com- munications and Networking in China, 2007. CHINACOM ’07."
+4788,40A_Tracking-Based_Multipath_Components_Clustering_Algorithm.pdf,技术文档,"In the process of signal propagation, there will be the path fading caused by the propagation distance, the shadow fading caused by obstacles, the doppler effect caused by the relative motion between the transmitter and the receiver, and the delay
+expansion caused by the differ- ent arrival time to the receiver of MPCs."
+4806,40A_Tracking-Based_Multipath_Components_Clustering_Algorithm.pdf,技术文档,"Considering the information of angle domain and delay of
+MPCs, [6] presents a method of clustering by using an or-
+dered cluster algorithm in the domain of machine learning.
+However, the clustering effect of this algorithm is not good, and later it needs manual observation to cluster MPCs."
+4819,40A_Tracking-Based_Multipath_Components_Clustering_Algorithm.pdf,技术文档,"The clustering ac-
+curacy in dynamic time-variant channels is low, and some
+of them are not suitable for dynamic time-variant channels.
+In the process of clustering analysis in dynamic time- variant channels, the characteristics of time-variant chan- nels need to be counted and tracked."
+4842,40A_Tracking-Based_Multipath_Components_Clustering_Algorithm.pdf,技术文档,"the parameters of distributions used in this paper are esti-
+mated using a nonlinear least-square regression method. In
+the dynamic simulation model, lifetime is a time window,
+which describes the time duration fromMPC appearance to
+disappearance.
+All the variations of MPC happen during its lifetime. It is found that MPC lifetime is independent of the mean values of MPC delay and azimuth [13]."
+4844,40A_Tracking-Based_Multipath_Components_Clustering_Algorithm.pdf,技术文档,"In this paper, the proposed algorithm is validated by us-
+ing randomly generated MPCs with a fixed number of ten. Simulation validation is done in the urban channel model
+in [13].
+Figures 2 (a)-(d) show the results of clustering al- gorithm for the channel with five clusters and ten MPCs in each cluster, where four successive snapshots are consid- ered."
+4848,40A_Tracking-Based_Multipath_Components_Clustering_Algorithm.pdf,技术文档,"The moving paths of MPCs are plotted by linking
+the MPCs in different snapshots. Figure 4 (b) shows the
+moving paths of cluster centroids.
+4 Conclusion In this paper, a novel framework of clustering and track- ing algorithm is proposed to solve the clustering problem in time-variant channels."
+7825,41Methodology_for_Multipath-Component_Tracking_in_Millimeter-Wave_Channel_Modeling.pdf,技术文档,"While the
+waypoints were the same for all TXs, the number of actual RX
+positions collected per transmitter varied between 60 and 108.
+This is because the distance between RX positions depends on the time required to download the data collected at each one, which is variable based on the register space. For TX1, the 108 RX positions were marked by Xs in Fig. 2(a). III."
+7857,41Methodology_for_Multipath-Component_Tracking_in_Millimeter-Wave_Channel_Modeling.pdf,技术文档,"Often clusters from a single acquisition contained only
+a few diffuse components, not enough for robust statisti-
+cal characterization.
+That is why, for MPC clustering and QD-parameter fitting, we actually aggregated MPCs from the eight small-scale acquisitions. Because they were taken a wavelength apart, the scattering is known to be independent. Fig. 3 displays the eight measurements."
+7872,41Methodology_for_Multipath-Component_Tracking_in_Millimeter-Wave_Channel_Modeling.pdf,技术文档,"All these issues render tracking multiple
+cursors with real measurements a challenge. A. Assignment Problem
+To deal with this challenge, we pose cursor tracking in the
+framework of the Assignment Problem.
+The problem has been applied successfully in the field of computer vision for object tracking over a sequence of images in which similar issues occur, i.e., objects appear similar to or blocked by other objects in the scene [40]."
+7879,41Methodology_for_Multipath-Component_Tracking_in_Millimeter-Wave_Channel_Modeling.pdf,技术文档,"The normalized values are then combined across all dimensions to formulate a single cost, c jk, jk+1 , between the two cursors c jk, jk+1 = 6 ∑ l=1 xl jk, jk+1 − min jk, jk+1 xl jk, jk+1 min jk, jk+1 xl jk, jk+1 − min jk, jk+1 xl jk, jk+1 .
+(8) Authorized licensed use limited to: EPFL LAUSANNE. Downloaded on December 17,2025 at 09:49:34 UTC from IEEE Xplore. Restrictions apply."
+7942,41Methodology_for_Multipath-Component_Tracking_in_Millimeter-Wave_Channel_Modeling.pdf,技术文档,"It is worth noting that reflections from other large objects
+in the environment were also detected, in particular, from the
+tables on the left side of the room from k = 76 . . . 101, hence
+mostly along the top and left segments of the loop.
+The path gain increased as the RX moved closer to TX1 and the distinct knee in the track corresponds with the third corner of the loop (k = 95)."
+7999,41Methodology_for_Multipath-Component_Tracking_in_Millimeter-Wave_Channel_Modeling.pdf,技术文档,"He is currently a Computer Engineer with
+the Communications Technology Laboratory,
+National institute of Statandards and Technology,
+Gaithersburg, MD, USA.
+His current research interests include millimeter-wave systems, tracking algorithms, and data processing. Ruoyu Sun (M’13–SM’17) was born in Hohhot, China."
+4910,42Quasi-Deterministic_Channel_Propagation_Model_for_an_Urban_Environment_at_28_GHz.pdf,技术文档,"limited field-of-view, dynamic range, link budget, etc.
+Thus, when considering locations singularly, clusters at the edge of the visibility region may appear small and/or weak and get dismissed as noise."
+4915,42Quasi-Deterministic_Channel_Propagation_Model_for_an_Urban_Environment_at_28_GHz.pdf,技术文档,"However, because the clustering is
+still implemented per location in the first step, the birth–death
+process is not observable. In [28]–[30], the inverse occurs, i.e.,
+Authorized licensed use limited to: EPFL LAUSANNE.
+Downloaded on December 17,2025 at 09:50:46 UTC from IEEE Xplore. Restrictions apply."
+4923,42Quasi-Deterministic_Channel_Propagation_Model_for_an_Urban_Environment_at_28_GHz.pdf,技术文档,"The key to the success of the algorithm is
+the closely and regularly spaced locations (about 1.1 m apart),
+over which the clusters changed incrementally, i.e., were similar
+in delay–angle.
+This enabled the delay–angle clusters to be
+clustered yet further over the location. Due to space limitations,
+just an overview of the algorithm is provided in the sequel.
+Thanks to negligible diffraction, the mmWave channel is considered sparse and can be represented as the LoS ray, and specular rays surrounded by diffuse rays clustered densely in delay–angle [3]–[5], [11]."
+4924,42Quasi-Deterministic_Channel_Propagation_Model_for_an_Urban_Environment_at_28_GHz.pdf,技术文档,"Thanks to negligible diffraction, the mmWave channel is
+considered sparse and can be represented as the LoS ray, and
+specular rays surrounded by diffuse rays clustered densely in
+delay–angle [3]–[5], [11].
+Because the number of measured diffuse rays per cluster tended to be low—anywhere between one and eight—the eight small-scale acquisitions per location were aggregated to populate the clusters with more rays for reliable parameter reduction."
+4971,42Quasi-Deterministic_Channel_Propagation_Model_for_an_Urban_Environment_at_28_GHz.pdf,技术文档,"García-Loygorri,
+“Millimeter-wave channel measurement based ray-tracing calibration and
+analysis in metro,” in Proc. IEEE Int. Symp. Antennas Propag. USNC-URSI
+Radio Sci. Meeting, Jul. 2019, pp. 1–2.
+[8] D. He et al., “Channel measurement, simulation, and analysis for high- speed railway communications in 5G millimeter-wave band,” IEEE Trans. Intell. Transp. Syst., vol. 19, no. 10, pp. 3144–3158, Oct. 2018."
+4976,42Quasi-Deterministic_Channel_Propagation_Model_for_an_Urban_Environment_at_28_GHz.pdf,技术文档,"Ai et al., “On indoor millimeter wave massive MIMO channels: Mea-
+surement and simulation,” IEEE J. Sel. Areas Commun., vol. 35, no. 7,
+pp. 1678–1690, Jul. 2017. [13] K.
+Guan et al., “Towards realistic high-speed train channels at 5G millimeter-wave band—Part I: Paradigm, significance analysis, and sce- nario reconstruction,” IEEE Trans. Veh. Technol., vol. 67, no. 10, pp. 9112–9128, Oct. 2018. [14] Siradel. [Online]."
+5047,43A_Framework_of_Automatic_Clustering_and_Tracking_for_Time-Variant_Multipath_Components.pdf,技术文档,"[d ( x j , uk )]2 }, (2) where number(k) is the number of scatterers in the kth cluster.
+We note that both the thresholds are calculated based on the results of previous snapshot Si−1. By adopting these two thresholds, the new clusters of Si will be defined as follows. 2a."
+5058,43A_Framework_of_Automatic_Clustering_and_Tracking_for_Time-Variant_Multipath_Components.pdf,技术文档,"1,
+and the pseudocode of this algorithm is also provided in
+Algorithm 1.
+In the proposed algorithm, an old cluster inherits the ID
+from its predecessor and a new cluster is assigned a new
+(unique) ID.
+Therefore, the evolution of clusters can be clearly tracked by identifying their IDs. Additionally, the tracking process is achieved automatically without artificial modification. III."
+5060,43A_Framework_of_Automatic_Clustering_and_Tracking_for_Time-Variant_Multipath_Components.pdf,技术文档,"RESULTS
+A. Time-Variant V2V Simulation
+To validate the proposed algorithm, a deterministic channel
+simulation based on ray-tracing tool is established, and the
+simulated environment is shown in Fig. 2. The simulation is
+conducted at 5.9 GHz.
+The environment consists of several buildings and traffic signs (marked as 1 to 9 in Fig."
+5073,43A_Framework_of_Automatic_Clustering_and_Tracking_for_Time-Variant_Multipath_Components.pdf,技术文档,"More comprehensive details of the ray-tracing
+simulator can be found in [13]. B. Clustering and Tracking Results
+In the ray-tracing simulator, totally 36 snapshots
+S1, S2, ..., S36 are recorded, and the value of δ is 5.
+The MCDs which include delay, AOA, and AOD are selected as the metric distances to partition all the MPCs into several clusters. The centroids are weighted by the powers of the MPCs."
+5113,43A_Framework_of_Automatic_Clustering_and_Tracking_for_Time-Variant_Multipath_Components.pdf,技术文档,"[13] M. Schack, “Integrated simulation of communication applications in
+vehicular environments,” Ph.D. dissertation, Inst. Nachrichtentechnik,
+Technische Universit Braunschweig, 2013. [14] D. S. Baum, J. Salo, M. Milojevic, P. Kyosti, and J. Hansen.
+(May 2005). MATLAB Implementation of the Interim Channel Model for Beyond-3G Systems (SCME). [Online]. Available: http://www.tkk.fi/ Units/Radio/scm/ Authorized licensed use limited to: EPFL LAUSANNE."
+5114,43A_Framework_of_Automatic_Clustering_and_Tracking_for_Time-Variant_Multipath_Components.pdf,技术文档,"(May 2005). MATLAB Implementation of the Interim Channel Model
+for Beyond-3G Systems (SCME). [Online]. Available: http://www.tkk.fi/
+Units/Radio/scm/
+Authorized licensed use limited to: EPFL LAUSANNE.
+Downloaded on December 17,2025 at 11:03:29 UTC from IEEE Xplore. Restrictions apply."
+4427,46A_novel_power_weighted_multipath_component_tracking_algorithm.pdf,技术文档,"China, morning@bjtu.edu.cn (2) State Key Laboratory of Rail Traffic Control and Safety, Beijing Jiaotong University,Beijing, 100044, China Abstract In mobile communications, the wireless channel has been widely considered to be time-variant.
+To statistically mod- el the time-variant channels, a power weighted dynamic multi-path components (MPCs) tracking algorithm is pro- posed in this paper, which is based on multiple-target track- ing.The problem of seeking potential position is considered"
+4431,46A_novel_power_weighted_multipath_component_tracking_algorithm.pdf,技术文档,"measurements in real-world.
+Our method is finally validated by using the simulated dynamic channels and is found to have good performance."
+4453,46A_novel_power_weighted_multipath_component_tracking_algorithm.pdf,技术文档,"MPCs in Si are donated by A1,A2, ...,Ami ,mi ∈ [0,90], and
+MPCs in Si+1 are donated by B1,B2, ...,Bmi , mi ∈ [0,90].
+An trajectory t is an ordered pair of MPCs from different snapshots, i.e., t = (Ama ,Bmb), meaning that MPC Ama in snapshot Si and the MPC Bmb in snapshot Si+1 are the same MPC."
+4465,46A_novel_power_weighted_multipath_component_tracking_algorithm.pdf,技术文档,"Consider the trajectory of a MPC
+as a set of ( Φ, τ , α ), where Φ is the position vector of
+the tracked MPC, which includes AoA, AoD, and τ and α
+are the delay and power of the tracked MPC, respectively.
+An aggregated pairwise probability is used as the measure between two MPCs in continuous snapshots: ∑ A∈Si B∈Si+1 PA,B =β1C (||ΦSi+1 B −ΦSi A ||)+β2C (|τSi+1 B − τSi A |) +β3C (|αSi+1 B −αSi A |) (6) where β1, β2, β3 are weight coefficients of azimuth,"
+4466,46A_novel_power_weighted_multipath_component_tracking_algorithm.pdf,技术文档,"An aggregated pairwise probability is used as the measure between two MPCs in continuous snapshots: ∑ A∈Si B∈Si+1 PA,B =β1C (||ΦSi+1 B −ΦSi A ||)+β2C (|τSi+1 B − τSi A |) +β3C (|αSi+1 B −αSi A |) (6) where β1, β2, β3 are weight coefficients of azimuth,
+delay, and power of the tracked MPCs, and α1+α2+α3 = 1. In this case, we use α1=0.3, α2=0.3, α3=0.4 to combine spatial proximity and power characterization into a pairwise prob- ability PSi,Si+1 A,B ."
+4505,46A_novel_power_weighted_multipath_component_tracking_algorithm.pdf,技术文档,"The problem of seeking potential position
+is solved by using a MAP estimation in a Markov random
+process. The dynamic trajectories in continuous snapshots
+are considered, and tracking results show a high recogni-
+tion accuracy.
+The tracking algorithm is validated by using simulated dynamic channels. It is found that the tracking algorithm can recognize trajectories correctly even in dense MPC scenarios."
+6944,6Machine-Learning-Based_3-D_Channel_Modeling_for_U2V_mmWave_Communications.pdf,技术文档,"Grant 201901052001; and in part by the Fundamental Research Funds for the Central Universities under Grant NS2020026 and Grant NS2020063.
+(Corresponding authors: Qiuming Zhu; Wei Fan.) Kai Mao, Qiuming Zhu, Maozhong Song, Hanpeng Li, and Benzhe Ning are with the Key Laboratory of Dynamic Cognitive System of Electromagnetic Spectrum Space, College of Electronic and Information Engineering,"
+6951,6Machine-Learning-Based_3-D_Channel_Modeling_for_U2V_mmWave_Communications.pdf,技术文档,"icantly affect the channel characteristics [6]–[8].
+Therefore, it is of vital importance to design accurate channel models for the design, optimization, and evaluation of U2V mmWave communication systems."
+6979,6Machine-Learning-Based_3-D_Channel_Modeling_for_U2V_mmWave_Communications.pdf,技术文档,"[45] modeled the path loss
+and channel coefficient by using an artificial neural network
+and integrated it into a GBSM-based channel simulation
+framework. These research works mainly focused on the con-
+ventional terrestrial communications.
+To our best knowledge, very few ML-based channel parameter estimation or modeling involves UAV mmWave communication scenario [46], [47]. Yang et al."
+7033,6Machine-Learning-Based_3-D_Channel_Modeling_for_U2V_mmWave_Communications.pdf,技术文档,"and β tx n,m(t; θg) are the AAoD and EAoD of propagation ray, respectively, and αrx n,m(t; θg) and βrx n,m(t; θg) are AAoA and EAoA of propagation ray, respectively.
+Moreover, the phase caused by rotation can be calculated by ψR n,m ( t; θg ) = 2π f0 c ( rrx n,m ( t; θg ) · Rrx v (t) · drx(t) ) + 2π f0 c ( rtx n,m ( t; θg ) · Rtx v (t) ·"
+7174,6Machine-Learning-Based_3-D_Channel_Modeling_for_U2V_mmWave_Communications.pdf,技术文档,"Both of them are lower than their
+thresholds, respectively. Therefore, Nk = 17 is the optimal
+cluster number for this case. Meanwhile, Fig. 7(b) gives the
+clustered results of AAoAs and EAoAs, where marks with
+the same color belong to the same cluster.
+In the figure, the rays for this channel are well clustered into 17 valid paths and the value of normalized SSE is only 0.11, which validates the effectiveness of the proposed clustering algorithm."
+7181,6Machine-Learning-Based_3-D_Channel_Modeling_for_U2V_mmWave_Communications.pdf,技术文档,"Restrictions apply. 17602 IEEE INTERNET OF THINGS JOURNAL, VOL. 9, NO. 18, 15 SEPTEMBER 2022
+Fig. 8. PDFs of training data, generated angle offsets, and conventional
+methods. Fig. 9. Trajectories of UAV with time-variant rotations and vehicle.
+radio propagation. Therefore, there would be some deviations between the empirical expressions and real inner relationship of channel data. It can be seen from Fig."
+6672,8Comparison_of_Clustering_Techniques_Using_an_Indoor_Measurement_At_300_GHz.pdf,技术文档,"In this work, four clustering
+techniques, using the same power-weighted MPC distance as the
+distance measure and having the same number of user-specified ini-
+tial parameters are introduced.
+The newly evolved techniques with uniform assumptions are next compared in terms of the average Sil- houette coefficient (ASC) to assess their clustering quality in terms of cluster compactness using data from an indoor measurement campaign."
+6757,8Comparison_of_Clustering_Techniques_Using_an_Indoor_Measurement_At_300_GHz.pdf,技术文档,"2) Follow step 3 as described in Section III-A for clustering. 3) Combine the closely spaced clusters based on
+environment-dependent MCD threshold, T , between
+the cluster centroids.
+4) The final clustering results are obtained by using the pruning technique as explained in step 5 of the KPM algorithm. C."
+6761,8Comparison_of_Clustering_Techniques_Using_an_Indoor_Measurement_At_300_GHz.pdf,技术文档,"2) Choose the first unlabeled MPC u from the dataset S and
+check if it has Nmin neighbors within ε power-weighted
+MCD distance.
+If the criteria is satisfied then cluster Cj is initiated with u as its core point and the neighbors as members of Cj ; otherwise, it is marked as an outlier and the algorithm moves to the penultimate step."
+6834,8Comparison_of_Clustering_Techniques_Using_an_Indoor_Measurement_At_300_GHz.pdf,技术文档,"2) For the majority of the Rx positions, all the identified
+clusters are also spectra verified when SC-KPM is used
+for clustering.
+This makes sense since all the a priori parameters (kinit and T ) for this method are either spectra or environment-based, and hence, the results are in good agreement with the measurement environment."
+6845,8Comparison_of_Clustering_Techniques_Using_an_Indoor_Measurement_At_300_GHz.pdf,技术文档,"RT Simulation and Matching
+This section begins with an overview of the 3-D model
+emulating the measurement environment that is used for the
+RT simulation. Post the description, the simulation results are
+presented for specular paths up to DB.
+The paths that match the measurement results as presented in the earlier section are then identified and labeled, as shown in Fig. 6."
+6877,8Comparison_of_Clustering_Techniques_Using_an_Indoor_Measurement_At_300_GHz.pdf,技术文档,"In
+conclusion, clustering techniques with environment-dependent
+user-defined parameters are observed to perform better both
+quantitatively and qualitatively.
+Hence, choosing environment- dependent user-defined parameters for the other techniques may improve the clustering performance of KPM, MCD-DBSCAN, and MCD-KPD. REFERENCES [1] A. Ghosh, R. Takahashi, K. Shibata, and M."
+7399,A_Kernel-Power-Density-Based_Algorithm_for_Channel_Multipath_Components_Clustering.pdf,技术文档,"To develop the cluster based channel model, MPC clustering
+is the first step so that the clusters’ number, positions, and
+delay and angular spreads can be parameterized.
+However, finding good clustering algorithms is very much an open and research-active topic. In the past, visual inspection [21] has been used to cluster MPCs for a long time."
+7426,A_Kernel-Power-Density-Based_Algorithm_for_Channel_Multipath_Components_Clustering.pdf,技术文档,"11, NOVEMBER 2017 requires the cluster initialization (delay and angle), and usually the weight factors of delay and angle need to be adjusted to obtain a reasonable output, which is subjective; in DBSCAN, the neighborhood radius and the minimum number of
+points to form a dense region are required."
+7444,A_Kernel-Power-Density-Based_Algorithm_for_Channel_Multipath_Components_Clustering.pdf,技术文档,"As mentioned in
+Section I, MPCs tend to appear in clusters, i.e., the MPCs
+in each cluster have similar parameters of power, delay,
+and angle.
+For each snapshot, the double-directional channel impulse response h can thus be expressed as follows: h(t, τ,T ,R,T ,R) = M∑ m=1 { Nm∑ n=1 √ αm,ne jφm,nδ(τ − τm − τm,n) × δ(T − T ,m − T ,m,n) × δ(R − R,m − R,m,n) × δ(T − T"
+7520,A_Kernel-Power-Density-Based_Algorithm_for_Channel_Multipath_Components_Clustering.pdf,技术文档,"It must be noted that the proposed clustering algorithm
+assumes that MPCs have been correctly estimated from mea-
+surements and does not consider the impact of estimation
+errors of MPCs.
+Actually, in the natural environments all channel sounding signals typically come from the same source and may be reflected by the same scatterer, individual MPCs thus are correlated and cannot be assumed independent."
+7621,A_Kernel-Power-Density-Based_Algorithm_for_Channel_Multipath_Components_Clustering.pdf,技术文档,"We use K = √
+T/2 as suggested
+in [45] and a heuristic argument is as follows: in general, each
+cluster has
+√
+2T points [61], whereas our algorithm requires
+that any two MPCs in each cluster are connected in ζ2 so
+that the cluster is compact.
+However, a K = √ 2T usually fails to yield such compactness [45] (i.e., any two MPCs in each cluster may not be connected in ζ2), therefore, we use K = ( √ 2T )/4 = √ T/2 as a heuristic approach to reduce the size of local region and to ensure the
+compactness of clustering."
+7650,A_Kernel-Power-Density-Based_Algorithm_for_Channel_Multipath_Components_Clustering.pdf,技术文档,"Tufvesson, “Propagation channel models for next-
+generation wireless communications systems,” IEICE Trans. Commun.,
+vol. E97-B, no. 10, pp. 2022–2034, 2014. [8] E. Bonek, “MIMO propagation channel modeling,” in Proc. IEEE
+EuCAP, Apr. 2013, pp.
+2488–2492. [9] H. Hofstetter, A. F. Molisch, and N. Czink, “A twin-cluster MIMO channel model,” in Proc. IEEE EuCAP, Nov. 2006, pp. 1–8. [10] L. Liu et al., “The COST 2100 MIMO channel model,” IEEE Wireless Commun., vol. 19, no. 6, pp. 92–99, Dec. 2012."
+3787,Air-to-Ground_Channel_Characterization_for_Low-Height_UAVs_in_Realistic_Network_Deployments.pdf,技术文档,"Section II-A defines the considered measurement
+environments, whereas Section II-B describes the employed
+measurement setup.
+A. Measurement Environment A measurement campaign consisting of horizontal flights at different heights in several suburban scenarios at the Jiading Campus, Tongji University, Shanghai, China, was performed."
+3842,Air-to-Ground_Channel_Characterization_for_Low-Height_UAVs_in_Realistic_Network_Deployments.pdf,技术文档,"Therefore, the esti- mated time-varying channel impulse response for the i th frame is expressed as hi(t, τ ) = M∑ l=1 αi,l exp{ j2πνi,l t}δ(τ − τi,l) (1) where t is the time variable, τ is the delay variable, M is the number of waves or paths considered,
+αi,l ∈ C is the lth-path amplitude, νi,l ∈ R and τi,l ∈ R are the respective Doppler frequency and delay for the lth path, and δ(·) is the Dirac delta function."
+3851,Air-to-Ground_Channel_Characterization_for_Low-Height_UAVs_in_Realistic_Network_Deployments.pdf,技术文档,"Finally, only the range of horizontal distances in
+which the speed of the UAV is stable (approximately from
+100 to 500 m) was considered.
+After graphically showing the results for the sample case, statistical fittings are proposed for all the combinations of flight heights, measurement environ- ment, and transmitter antenna; a discussion on the obtained results is provided."
+3860,Air-to-Ground_Channel_Characterization_for_Low-Height_UAVs_in_Realistic_Network_Deployments.pdf,技术文档,"Fig. 4(a) shows the relative received power values for the
+sample case, whereas Fig. 4(b) shows the corresponding linear
+fit for each of the relative received power clouds, obtained by
+applying a robust linear fit method [71].
+All the obtained path loss exponents are detailed in Table V, for both transmitter antennas as well as for the two environments considered. Authorized licensed use limited to: TONGJI UNIVERSITY."
+4085,Air-to-Ground_Channel_Characterization_for_Low-Height_UAVs_in_Realistic_Network_Deployments.pdf,技术文档,"His research
+interests include channel measurements, parameter estimation and modeling,
+and experimental evaluation of wireless communication systems. Xuesong Cai received the B.S. and Ph.D. (Hons.)
+degrees from Tongji University, Shanghai, China, in 2013 and 2018, respectively. In 2015, he conducted a three-month internship with Huawei Technologies, Shanghai."
+4088,Air-to-Ground_Channel_Characterization_for_Low-Height_UAVs_in_Realistic_Network_Deployments.pdf,技术文档,"From 2018 to 2020,
+he was a Post-Doctoral Research Fellow with the
+Department of Electronic Systems, APMS Section,
+Aalborg University (AAU), Aalborg, Denmark.
+Since April 2020, he has been a Post-Doctoral Fellow with the Wireless Communication Networks Section, Department of Electronic Systems, AAU, cooperating with Nokia Bell Labs, Aalborg."
+599,Cluster_Characteristics_in_a_MIMO_Indoor_Propagation_Environment.pdf,技术文档,"However, both scenarios lead to the
+same global azimuth spread. In this paper we therefore take
+the approach to characterise multipath clusters individually
+and investigate their CASs and their fading statistics.
+This
+approach extends the global view of overall fading statistics
+and a single angular spread for the environment. A. Related work
+Saleh and Valenzuela observed multipath clustering in the
+delay domain [5].
+There are various definitions of “clusters” (e.g. [6], [7]). In our understanding a multipath cluster is a group of MPCs with similar propagation parameters, such as AoA, AoD, and delay."
+600,Cluster_Characteristics_in_a_MIMO_Indoor_Propagation_Environment.pdf,技术文档,"There are various definitions of “clusters”
+(e.g. [6], [7]). In our understanding a multipath cluster is a
+group of MPCs with similar propagation parameters, such as
+AoA, AoD, and delay.
+In [8] and [9], experimental investigations showed that line- of-sight (LOS) scenarios exhibit Rician fading, while non-line- of-sight (NLOS) scenarios exhibit Rayleigh fading, which our results will confirm for clusters."
+619,Cluster_Characteristics_in_a_MIMO_Indoor_Propagation_Environment.pdf,技术文档,"We found the intuitive result that NLOS clus-
+ters followed a Rayleigh distribution, but LOS clusters
+showed a Rician fading distribution. C. Organisation
+The paper is organized as follows.
+Section II describes the measurement equipment, and the indoor environment investi- aged during the channel sounding campaign. In Section III we introduce the methods for the cluster identification and cluster parameter estimation."
+718,Cluster_Characteristics_in_a_MIMO_Indoor_Propagation_Environment.pdf,技术文档,"Due
+to our method using SAGE estimates based on the specular
+wave model, we only state a value of the rms CAS, and not
+a distribution function of the power within a this would yield
+demonstrably false results [29].
+The reader is referred to this reference for the detailed explanation."
+745,Cluster_Characteristics_in_a_MIMO_Indoor_Propagation_Environment.pdf,技术文档,"The Rice
+factor is the ratio between the power of the dominant com-
+ponent and that of the other components. In the simulation,
+we specify Rice fading only for clusters with CAS equal to
+0.1◦ and use Rayleigh fading for clusters with larger CAS.
+This consideration is based on physical wave propagation, as clusters showing very small CAS can be considered as point sources or specular reflections. Thus, such clusters exhibit Rician fading."
+844,Cluster_Characteristics_in_a_MIMO_Indoor_Propagation_Environment.pdf,技术文档,"His current areas of research include stochastic modelling and estimation of the radio channel, characterization of multiple-input multiple-output (MIMO) channels, and iterative (turbo) techniques for joint channel estimation and data detection/decoding in
+multi-user communication systems."
+892,Dynamic_Channel_Modeling_for_Indoor_Millimeter-Wave_Propagation_Channels_Based_on_Measurements.pdf,技术文档,"These models may
+exhibit poor performance in scenarios like hall or airport
+where the distance between the users and base stations can
+be tens of meters.
+ii) Regarding the MPC parameter esti- mation, the coherent information across a whole large-array or the whole band is usually not adequately exploited."
+913,Dynamic_Channel_Modeling_for_Indoor_Millimeter-Wave_Propagation_Channels_Based_on_Measurements.pdf,技术文档,"IV, data processing including the high-resolution
+propagation parameter estimation and cluster identification
+and tracking is elaborated. Based on Sect. IV, the established
+dynamic channel model is investigated in Sect. V.
+Finally, conclusive remarks are included in Sect. VI. II. MEASUREMENT CAMPAIGN In this section, a recently conducted measurement campaign in an indoor area with a hall and a corridor is presented."
+1023,Dynamic_Channel_Modeling_for_Indoor_Millimeter-Wave_Propagation_Channels_Based_on_Measurements.pdf,技术文档,"The colors of dots
+denote clusters power, and the dots belong to one cluster are
+connected with lines. It can be observed that clusters evolve in
+delay and azimuth domains. For examples, it can be observed
+in Fig.
+6(a) that the delay and azimuth of LoS cluster increases 5The value of ηMCD,2 is selected practically. The attempt is to guarantee the cluster tracking results provide good match with the physical propagation mechanisms."
+1133,Dynamic_Channel_Modeling_for_Indoor_Millimeter-Wave_Propagation_Channels_Based_on_Measurements.pdf,技术文档,"The cluster born delay and born azimuth in
+both scenarios were found to obey log-normal and uniform
+distributions, respectively. In addition, it has been found that
+the born rate of clusters are similar in both scenarios.
+The overall statistics can be found in Table IV. The established dynamic model can provide valuable reference for evaluating the performance of 5G and beyond systems."
+1183,Dynamic_Channel_Modeling_for_Indoor_Millimeter-Wave_Propagation_Channels_Based_on_Measurements.pdf,技术文档,"Maulik and S. Bandyopadhyay, “Performance evaluation of some
+clustering algorithms and validity indices,” IEEE Trans. Pattern Anal. Mach. Intell., vol. 24, no. 12, pp. 1650–1654, Dec. 2002. [50] K. Kryszczuk and P.
+Hurley, “Estimation of the number of clusters using multiple clustering validity indices,” in Multiple Classifier Systerm, N. El Gayar, J. Kittler, and F. Roli, Eds. Berlin, Germany: Springer, 2010, pp. 114–123. [51] M. K."
+1220,Dynamic_Channel_Modeling_for_Indoor_Millimeter-Wave_Propagation_Channels_Based_on_Measurements.pdf,技术文档,"He has been one of the pioneers in establishing over-the-air
+measurement systems.
+The measurement technique is now well established for mobile terminals with single antennas and he was chairing the various COST groups with liaison to 3GPP and CTIA for over-the-air test of MIMO terminals. He is also involved in MIMO OTA measurement."
+3329,Empirical_Dynamic_Modeling_for_Low-Altitude_UAV_Propagation_Channels.pdf,技术文档,"Grant ED431G2019/01, in part by the Agencia Estatal de Investigación of Spain under Grant RED2018-102668-T and Grant PID2019- 104958RB-C42, in part by the ERDF funds of the EU (FEDER Galicia 2014–2020 and AEI/FEDER Programs, UE), and in part by the
+Austrian Fed- eral Ministry for Digital and Economic Affairs and the National Foundation for Research, Technology and Development."
+3344,Empirical_Dynamic_Modeling_for_Low-Altitude_UAV_Propagation_Channels.pdf,技术文档,"What is more, accurate measurement-based channel models
+are necessary in order to perform cost-efficient communi-
+cations performance evaluations based on simulations [8]. Many results were already proposed in literature, such as
+in [9]–[19].
+In these papers, stochastic models for the path loss, shadowing, delay spread and other propagation channel characteristics are proposed. However, due to the inherent mobility of UAVs, the A2G propagation channel for UAVs is time-variant."
+3361,Empirical_Dynamic_Modeling_for_Low-Altitude_UAV_Propagation_Channels.pdf,技术文档,"Based on the detected trajectories, a dynamic
+A2G propagation channel model for UAVs is proposed.
+The results for 8 different height values ranging from 15m to 105m and UAV-BS distances between 50m and 500m were obtained and analyzed in a systematical way, which ensures the broad applicability of the proposed model."
+3484,Empirical_Dynamic_Modeling_for_Low-Altitude_UAV_Propagation_Channels.pdf,技术文档,"Hence, the tracked
+trajectories will be also ordered by the increasing horizontal
+distance of their starting points.
+Due to the LoS paths are determined by the positions of the BS and the UAV and the NLoS paths are always randomly generated during the flight of the UAV, the delay value of the LoS paths is more predictable."
+3496,Empirical_Dynamic_Modeling_for_Low-Altitude_UAV_Propagation_Channels.pdf,技术文档,"Modeling of the starting
+point of the NLoSTs can be found in Section IV-C. In Section
+IV-D we study the initial relative delay between the LoST and
+the NLoSTs.
+Section IV-E studies the number of trajectories along the flight and its dependence with the flight height. Section IV-F gives the correlation coefficients between the different statistical parameters extracted for the trajectories."
+3536,Empirical_Dynamic_Modeling_for_Low-Altitude_UAV_Propagation_Channels.pdf,技术文档,"trajectory, respectively, and q = 0, 1, . . . , Q − 1, being Q the total number of detected trajectories.
+For each trajectory, we obtain the values of kq and bq by means of the least squares method. Fig. 12a shows the fitting results for all the detected trajectories, corresponding the dashed line to the LoST and the solid ones to the NLoSTs."
+1276,Empirical_Low-Altitude_Air-to-Ground_Spatial_Channel_Characterization_for_Cellular_Networks_Connectivity.pdf,技术文档,"One probable
+reason is the difficulty in designing powerful multiple-input-
+multiple-output (MIMO) channel measurement systems with
+acceptably low weights that can be installed on a small-sized
+UAV with limited load capacity.
+However, the spatial char- acteristics of the low-altitude A2G channels are essential to evaluate or verify various solutions proposed, e.g. the 1It is worth noting that although D. Matolak et al."
+1351,Empirical_Low-Altitude_Air-to-Ground_Spatial_Channel_Characterization_for_Cellular_Networks_Connectivity.pdf,技术文档,"To avoid
+possible problems caused by, e.g. the warming-up stage of the
+USRPs, only the latter 16×180 CIRs were considered for the
+following investigations.
+In addition, we denote the array CIRs extracted for a detected cell in one measurement snapshot as h(m, t, τ) where m ∈ {1, · · · , M ; M = 16}, t and τ indicates the antenna index, time and delay, respectively."
+1420,Empirical_Low-Altitude_Air-to-Ground_Spatial_Channel_Characterization_for_Cellular_Networks_Connectivity.pdf,技术文档,"Moreover, the Tx RF port of this USRP
+was directly connected to the Rx RF port of the primary USRP
+(which was connected to the first antenna of the UCA in
+the measurements).
+The cable used in the field measurements was still used for the direct connection with a necessary attenuator added."
+1439,Empirical_Low-Altitude_Air-to-Ground_Spatial_Channel_Characterization_for_Cellular_Networks_Connectivity.pdf,技术文档,"(10)
+The final parameter set obtained for one measurement snapshot
+is denoted as Θ̂ = [α̂, τ̂, φ̂, θ̂; 	 ∈ L]. Moreover, it is
+essential to determine an appropriate L (that can change for
+different snapshots or cells) to avoid over-estimation.
+The Akaike information criterion (AIC) principle [47], [48] is exploited where the L that leads to the minimum AIC is used, which is equivalently to find the number of estimated paths with signal-to-noise-ratio (SNR) above a certain thresh- old [48]."
+1455,Empirical_Low-Altitude_Air-to-Ground_Spatial_Channel_Characterization_for_Cellular_Networks_Connectivity.pdf,技术文档,"K-Power-Means (KPM) [49], [50], image-
+processing-based methods [51], [52] and several others [53],
+[54] can be found in the literature. In this work, we utilize
+the multipath component distance (MCD)-threshold based
+principle [55].
+The reasons are as follows: i) Based on the observation of the HRPE results obtained for the measured channels, it is found that different path-groups are quite well separated with paths confined in a certain delay-angle region as exemplified in Fig."
+1608,Empirical_Low-Altitude_Air-to-Ground_Spatial_Channel_Characterization_for_Cellular_Networks_Connectivity.pdf,技术文档,"Guvenc, and D. Matolak, “UWB channel sounding and
+modeling for UAV air-to-ground propagation channels,” in Proc. IEEE
+Global Commun. Conf. (GLOBECOM), Dec. 2016, pp. 1–7. [35] J. Rodríguez-Piñeiro, Z. Huang, X. Cai, T. Domínguez-Bolaño, and
+X.
+Yin, “Geometry-based MPC tracking and modeling algorithm for time-varying UAV channels,” IEEE Trans. Wireless Commun., vol. 20, no. 4, pp. 2700–2715, Apr. 2021. [36] C. Yan, L."
+2955,Geometry-Based_MPC_Tracking_and_Modeling_Algorithm_for_Time-Varying_UAV_Channels.pdf,技术文档,"Downloaded on January 11,2024 at 02:19:50 UTC from IEEE Xplore. Restrictions apply. 2702 IEEE TRANSACTIONS ON WIRELESS COMMUNICATIONS, VOL. 20, NO. 4, APRIL 2021
+MPCs.
+This model can be used the for the chan- nel prediction, channel inference or, in particular, to help to identify the objects originating the dif- ferent MPCs."
+2992,Geometry-Based_MPC_Tracking_and_Modeling_Algorithm_for_Time-Varying_UAV_Channels.pdf,技术文档,"The propagation environment includes a single scatterer
+as well as a non-reflecting wall.  · 2 denotes the Euclidean distance.
+The term corresponding to the last hop can be written as dpLH = S−U2 =  (dS − d)2 + d2 U + (hS − hU)2, (3) where  · 2 denotes the Euclidean distance, S is the last scatterer (the BS in the case of the LoS component), dS"
+2994,Geometry-Based_MPC_Tracking_and_Modeling_Algorithm_for_Time-Varying_UAV_Channels.pdf,技术文档,"the scatterer and the BS, dU the distance between the scatterer and the flight trajectory and hS the height of the scatterer.
+dpLH 2 , as given in (3), can be written as a hyperbolic curve with respect to the horizontal distance between the transmitter and the receiver, d, as Ad2 − C  dpLH 2 + Dd + EdpLH + F = 0, (4) with A = 1, C = 1,"
+3084,Geometry-Based_MPC_Tracking_and_Modeling_Algorithm_for_Time-Varying_UAV_Channels.pdf,技术文档,"A quadratic fit of the trajectory defined by the delays of the
+IMPCs (ordered by increasing horizontal BS-UAV distance)
+contained in the non-overlapping SMPCs is obtained. Two
+distance metrics are defined to evaluate the fit quality.
+In order to define the distance metrics consider a sample case in which the IMPCs contained in the non-overlapping SMPCs, ordered by increasing horizontal distance, are denoted by S =  s1, s2, . . . , s|S| and plotted in Fig. 3."
+3091,Geometry-Based_MPC_Tracking_and_Modeling_Algorithm_for_Time-Varying_UAV_Channels.pdf,技术文档,"Downloaded on January 11,2024 at 02:19:50 UTC from IEEE Xplore. Restrictions apply.
+RODRÍGUEZ-PIÑEIRO et al.: GEOMETRY-BASED MPC TRACKING AND MODELING ALGORITHM 2707 Algorithm 2 Detection of LMPCs Let G be defined as the set comprised by the SMPCs previously created, i.e., G := {G1,G2, . . ."
+3147,Geometry-Based_MPC_Tracking_and_Modeling_Algorithm_for_Time-Varying_UAV_Channels.pdf,技术文档,"• GPS-disciplined oscillator: generates the common ref-
+erence signals for transmitter/receiver synchronization
+12Coordinates of the transmitter expressed as (latitude, longitude) are:
+(31.2873872◦ , 121.2040907◦).
+13Coordinates of the starting point and end point expressed as (latitude, lon- gitude) are: (31.287433◦ , 121.204179◦) and (31.288310◦ , 121.208793◦)."
+1,introduction.pdf,final project introduction,"Telecommunications Circuits Laboratory OFDM Project Instructions Telecommunications Circuits Laboratory EPFL November 25, 2025 OFDM project You will implement an OFDM system and use it to transmit and receive data using a loudspeaker and microphone.
+Advices ■ You should start from the provided template, but can reuse part of the code developed for the single carrier system (the preamble is still single carrier). ■ Add element incrementally."
+3,introduction.pdf,final project introduction,"Implement both the transmitter and receiver part side by side to be able to
+verify that each addition works. ■ Start using the emulated AWGN channel mode for transmission with a high SNR.
+If your system does not work in a simple channel without noise, it will not work with a real channel. ■ Plot the constellation and the frequency component of your signal at different stages of the system to verify that the signal is as expected."
+12,introduction.pdf,final project introduction,"Telecommunications Circuits Laboratory OFDM Project Instructions Telecommunications Circuits Laboratory EPFL November 25, 2025 OFDM project You will implement an OFDM system and use it to transmit and receive data using a loudspeaker and microphone.
+Advices ■ You should start from the provided template, but can reuse part of the code developed for the single carrier system (the preamble is still single carrier). ■ Add element incrementally."
+14,introduction.pdf,final project introduction,"Implement both the transmitter and receiver part side by side to be able to
+verify that each addition works. ■ Start using the emulated AWGN channel mode for transmission with a high SNR.
+If your system does not work in a simple channel without noise, it will not work with a real channel. ■ Plot the constellation and the frequency component of your signal at different stages of the system to verify that the signal is as expected."
+18,introduction.pdf,final project introduction,"Describe your attempts at solving the problem. Explain what
+possible causes you have excluded and how/why. 2/4
+Presentation Instructions
+■ The last week of the semester: 10 minutes for presentation, 5 minutes for questions.
+■ The presentation should essentially be a summary of the report providing the key answer and observations for each task described in the instructions. ■ All students of the group should present approximately equal amount of content."
+21,introduction.pdf,final project introduction,"3/4
+Project Hand-in
+Each group should upload to Moodle (only one student in each group needs to submit, and all group
+members’ name should be in the report/presentation slides):
+■ After the presentation (c.f.
+Submission deadline on Moodle): 1 One report 2 The MATLAB code 3 The presentation slides (unmodified from what was used during the presentation) ■ During the exam session: return the material borrowed. 4/4"
+2557,Joint_Design_of_Communication_and_Sensing_for_Beyond_5G_and_6G_Systems.pdf,技术文档,"possible usage of multi- band transceivers.
+This part is handled in section III. Then we discuss new research challenges in section IV and we summarize and provide an outlook in section V. II."
+2668,Joint_Design_of_Communication_and_Sensing_for_Beyond_5G_and_6G_Systems.pdf,技术文档,"Communication processing flexibility refers to the pos-
+sibility to embed pilot and control information and ease
+of use of MIMO algorithms.
+Time-multiplexing of FMCW and other waveforms may require duplication of certain RF hardware components but could help to ease the full duplex challenge."
+2722,Joint_Design_of_Communication_and_Sensing_for_Beyond_5G_and_6G_Systems.pdf,技术文档,"4a for
+one beam.
+The signaling overhead for radar excitation (under the assumption that the radar signals cannot be used for carrying data which is often the case with analog beamform- ing) is irrespective of carrier frequency but increases with increasing target velocity"
+2812,Joint_Design_of_Communication_and_Sensing_for_Beyond_5G_and_6G_Systems.pdf,技术文档,"A further example is to exploit geolocation information
+for beamforming [43].
+• Further new waveform candidate schemes Besides the main options described in section III.B.4, there are several other promising alternatives and extensions which need further study for JCAS."
+2814,Joint_Design_of_Communication_and_Sensing_for_Beyond_5G_and_6G_Systems.pdf,技术文档,"DFT-spreading on
+top of OFDM has been mentioned in III.B.4, but there
+are farther-reaching interesting alternatives. One can
+use 2-D transformations on top of OFDM, e.g.
+such as used in the so-called OTFS scheme [48], which may especially suited for high velocity high delay spread channels. V."
+2868,Joint_Design_of_Communication_and_Sensing_for_Beyond_5G_and_6G_Systems.pdf,技术文档,"Elferink, and J. Janssen, ‘‘FMCW radar with broadband
+communication capability,’’ in Proc. Eur. Radar Conf., Munich, Germany,
+Oct. 2007, pp. 130–133. [45] C.-H. Wang and O.
+Altintas, ‘‘Demo: A joint radar and communication system based on commercially available FMCW radar,’’ inProc. IEEEVeh. Netw. Conf. (VNC), Taipei, Taiwan, Dec. 2018, pp. 1–2. [46] I. Ahmed, H. Khammari, A. Shahid, A. Musa, K."
+1700,Measurement-Based_3-D_Channel_Modeling_With_Cluster-of-Scatterers_Estimated_Under_Spherical-Wave_Assumption.pdf,技术文档,"In such cases,
+a path’s geometrical parameters, such as direction of arrival,
+are different with respect to (w.r.t.) individual array elements.
+The invalidity of SSC becomes more evident when the last-hop scatterer, i.e. the scatterer located at the last-bounce of a path is within a certain region surrounding the receiver (Rx) array."
+1837,Measurement-Based_3-D_Channel_Modeling_With_Cluster-of-Scatterers_Estimated_Under_Spherical-Wave_Assumption.pdf,技术文档,"The
+Tx antenna was fixed on the top of 2 m height pole, located
+near a glass window at the opposite side of the room. During
+the campaign, the SIMO channels with four different positions
+of Rx virtual array were measured.
+The objects in the room include a large meeting table, wooden bookshelf, and chairs. The locations of those objects together with the four positions of the Rx antenna array are marked in Figs. 4(a) and 4(c)."
+1898,Measurement-Based_3-D_Channel_Modeling_With_Cluster-of-Scatterers_Estimated_Under_Spherical-Wave_Assumption.pdf,技术文档,"Compared with the K-power means,
+the MCD clustering algorithm does not need to initialize and
+pre-assume the cluster centroids, cluster number, and path
+distribution, etc.
+In [43], it shows that the MCD clustering algorithm outperforms the K-power means algorithm. In our work, we propose an updated MCD clustering algorithm based on that introduced in [42] and [38] by taking into account the scatterers’ locations."
+2017,Measurement-Based_3-D_Channel_Modeling_With_Cluster-of-Scatterers_Estimated_Under_Spherical-Wave_Assumption.pdf,技术文档,"With scatterers’ locations specified, the SSCMs are not only applicable for generating communication channel realizations, but also capable of depicting the environment composition from the propagation perspective, considered to be an advantage also for
+integrated sensing and communication (ISAC) technique development and application verification."
+2054,Measurement-Based_3-D_Channel_Modeling_With_Cluster-of-Scatterers_Estimated_Under_Spherical-Wave_Assumption.pdf,技术文档,"Yang, “A non-stationary
+geometry-based MIMO channel model for millimeter-wave UAV net-
+works,” IEEE J. Sel. Areas Commun., vol. 39, no. 10, pp. 2960–2974,
+Oct. 2021. [38] N. Czink, X. Yin, H. Ozcelik, M. Herdin, E. Bonek, and B. H.
+Fleury, “Cluster characteristics in a MIMO indoor propagation environment,” IEEE Trans. Wireless Commun., vol. 6, no. 4, pp. 1465–1475, Apr. 2007."
+2066,Measurement-Based_3-D_Channel_Modeling_With_Cluster-of-Scatterers_Estimated_Under_Spherical-Wave_Assumption.pdf,技术文档,"integrated communication and sensing channel research.
+Authorized licensed use limited to: TONGJI UNIVERSITY. Downloaded on June 06,2024 at 10:15:13 UTC from IEEE Xplore. Restrictions apply."
+2124,Measurement-Based_Wideband_Space-Time_Channel_Models_for_77GHz_Automotive_Radar_in_Underground_Parking_Lots.pdf,技术文档,"In [8], [9], channel modeling were carried out for
+seaborne radar and ultrawideband (UWB) radars respectively,
+but the environment is different from vehicular radar.
+[10], [11] studied the model of mutual interference between vehicular radar in complex road scenarios, which was different from the formation mechanism of self-interference that is concerned in this paper."
+2232,Measurement-Based_Wideband_Space-Time_Channel_Models_for_77GHz_Automotive_Radar_in_Underground_Parking_Lots.pdf,技术文档,"Because of the super-resolution, higher accuracy, fast con-
+vergence and relatively low computational complexity, the
+well-known SAGE algorithm [38] is used to extract multipath
+components (MPCs) of the channel.
+Given the observation y( f ); f ∈ { f1, . . . , fN f }, where N f represents the total number of frequency bins. The parameters to estimate are denoted as  = [αm, τm , νm; m = 1, . . . , M], where the"
+2233,Measurement-Based_Wideband_Space-Time_Channel_Models_for_77GHz_Automotive_Radar_in_Underground_Parking_Lots.pdf,技术文档,"Given the observation y( f ); f ∈ { f1, . . . , fN f }, where N f
+represents the total number of frequency bins. The parameters
+to estimate are denoted as  = [αm, τm , νm; m = 1, . . . , M],
+where the subscript m represent the path index.
+y( f ) can be expressed as, y( f ) = M∑ m=1 H ( f ; θm) + ω( f ), (11) where H ( f ; θm) represent the transfer function of individual paths and ω( f ) represents white gaussian noise."
+2234,Measurement-Based_Wideband_Space-Time_Channel_Models_for_77GHz_Automotive_Radar_in_Underground_Parking_Lots.pdf,技术文档,"y( f ) can be
+expressed as,
+y( f ) =
+M∑
+m=1
+H ( f ; θm) + ω( f ), (11)
+where H ( f ; θm) represent the transfer function of individual
+paths and ω( f ) represents white gaussian noise.
+We choose the subset of the parameters to be updated in each iteration of the SAGE algorithm to be θm = [αm , τm , νm ], i.e. the parameters of individual paths."
+2282,Measurement-Based_Wideband_Space-Time_Channel_Models_for_77GHz_Automotive_Radar_in_Underground_Parking_Lots.pdf,技术文档,"A. Principle and Procedures of Association Algorithm
+The main idea of a MPC trajectory association algorithm is
+to measure the similarity of MPCs parameters for adjacent
+snapshots by means of the multipath component distance
+(MCD) [45].
+When the minimum MCD between all MPCs of the (n + 1)th snapshot and the mth MPCs of the nth snapshot is below a certain threshold, the two MPCs are considered to belong to the same trajectory, meaning that the two MPCs are indeed the same MPC (originated"
+2434,Measurement-Based_Wideband_Space-Time_Channel_Models_for_77GHz_Automotive_Radar_in_Underground_Parking_Lots.pdf,技术文档,"ACKNOWLEDGMENT
+The authors would like to express their thanks to the col-
+leagues at the China-Deutsch Center for Intelligent Systems,
+Tongji University for their supports during the research. REFERENCES
+[1] Y. Liu, C.-X. Wang, C. F. Lopez, G.
+Goussetis, Y. Yang, and G. K. Karagiannidis, “3D non-stationary wideband tunnel channel mod- els for 5G high-speed train wireless communications,” IEEE Trans. Intell. Transp. Syst., vol. 21, no. 1, pp. 259–272, Jan. 2020."
+23,projectInstructions.pdf,项目文档,"Wireless Receivers: Algorithms and Architectures OFDM Project Fall Semester Telecommunications Circuits Laboratory EPF Lausanne 1 Orthogonal Frequency Division Multiplexing Wideband single carrier systems require very complicated equalization and channel
+estimation schemes due to frequency selective fading."
+24,projectInstructions.pdf,项目文档,"estimation schemes due to frequency selective fading.
+Orthogonal frequency division multiplexing (OFDM) is a way to convert a wideband channel into many intersymbol interference free narrowband channels, for which equalization and channel estimation are straightforward."
+84,projectInstructions.pdf,项目文档," Up to which SNR can you reach a BER < 1%, using the default configuration
+proposed. 2. Implement a phase tracking method for your system and use the emulated channel ID 2
+to evaluate your implementation.
+ How many OFDM symbols can you receive successfully without and with the phase tracking method you implemented?  Can you explain why your phase tracking method fails after a certain number of OFDM symbols?"
+499,projectInstructions.pdf,技术文档,"1.1 The Concept of OFDM
+Imagine that we want to transmit a data stream, consisting of complex symbols, at a symbol
+rate R.
+In a single carrier system (as we have discussed up to now), the data symbols would simply be transmitted one after the other, using the whole available bandwidth B, which is approximately equal to the desired symbol rate R."
+567,projectInstructions.pdf,技术文档," Build the transmitter and receiver in parallel, to test that every part of the transmitter
+and receiver are working together correctly, e.g., test the mapping with the demapping,
+the up-conversion with the down-conversion, etc.
+ OFDM can have a high peak-to-average power ratio (PAPR). Thus, the large dynamic range can pose problems, like sound clipping."
+568,projectInstructions.pdf,技术文档," OFDM can have a high peak-to-average power ratio (PAPR). Thus, the large dynamic
+range can pose problems, like sound clipping.
+To get best results, ensure that your preamble and the OFDM symbols have the same energy, and that the signal you send to the speaker has most of its absolute values ≤ 1.  If you experience issues with the recording, e.g., very low SNR even with clearly"
+104,wireless_communications_lab0_instructions.pdf,技术文档,"Wireless Receivers: Algorithms and Architectures Assignment 00
+Fall Semester
+Telecommunications Circuits Laboratory
+EPFL
+0 Warmup
+Introduction
+Virtually all modern communication systems are based on digital data transmission, e.g.
+mobile networks like GSM, UMTS and LTE, or broadcast systems like DVB. To detect the data in the receiver, the distortions that are introduced during the transmission must be estimated and corrected."
+109,wireless_communications_lab0_instructions.pdf,技术文档,"Therefore, in each lab you will adapt the receiver to more and more realistic channels by
+adding components like synchronization units and estimators for unknown channel parameters.
+In the end, you will have built a receiver that could be used in a realistic communication system. As we are only concerned with the digital part of the receiver, we start our examination behind the A/D converter."
+115,wireless_communications_lab0_instructions.pdf,技术文档,"If you are unfamiliar with MATLAB, we suggest that you start with
+reading the “Getting Started” section in the MATLAB documentation, which can be found at
+https://ch.mathworks.com/help/matlab/index.html.
+There are also many tutorials available in the internet, for example http://www.cyclismo. org/tutorial/matlab/."
+121,wireless_communications_lab0_instructions.pdf,技术文档,"func- tion is applied elementwise.
+The variable pi is predefined with π, the variables i and j are predefined with the complex number √ −1 Most available operators have their usual meaning, as known from other programming lan- guages like C/C++."
+124,wireless_communications_lab0_instructions.pdf,技术文档,"Since we are mainly dealing with complex-valued vectors, you
+also need to differentiate between the transpose operators ′ and .′.
+The prime ′ is the hermitian- transpose operator, i.e. a′ is the transpose and complex-conjugate of a, whereas a.′ is simply the transpose of a. MATLAB provides an in-program help for each function, which can be accessed by the help <function> command."
+131,wireless_communications_lab0_instructions.pdf,技术文档,"4. Complete the code to solve the task at hand. 5. Copy and paste the code you judge as working in MATLAB grader and submit it. 0.1.1
+Your Tasks A0T1 Complete the provided script to compute y = ej2πfx for x = 3 and f = 1 A0T2 Complete the provided function to compute y = ej2πfx for any x and f = 1 0.2 The BSC Channel Channel Receiver Transmitter Source Mapper Channel Demap."
+162,wireless_communications_lab1_instructions.pdf,技术文档,"1The notation x ∼ N(µ, σ2) means that the random variable x is Gaussian distributed with mean µ and variance σ2 , i.e. the probability density function (PDF) is p(x) = 1 √ 2πσ2e − (x−µ)2 2σ2 .
+context means that the noise samples are uncorrelated, i.e. E{w[m]w∗[n]} = σ2 wδ[m−n]."
+165,wireless_communications_lab1_instructions.pdf,技术文档,"(1.1)
+An important measure in communication systems is the ratio of average signal power to average
+noise power (signal-to-noise ratio, SNR), usually expressed in decibel:
+SNR[dB] = 10 log10
+(
+E{|a[n]|2}
+E{|w[n]|2}
+)
+.
+(1.2) Im Re 01 0011 10 Figure 1.4: Alternative Mapping of bit pairs b0b1 to QPSK symbols Since the power of the data symbols is normalized to 1(|a[n]|2 ≡ 1), the SNR of our system is 1/σ2 w ."
+171,wireless_communications_lab1_instructions.pdf,技术文档,"Plot the received symbols as clouds of points in the complex plane. Compare plots of the
+noisy constellations of the received signal for different channel conditions. A1T2 • For the signal space constellation diagram shown in Fig.
+1.5, find the average energy of the red and blue constellations (independently). 2In later chapters, the signals that you get will already contain the impairments introduced by the channel, e.g., a timing or phase error."
+177,wireless_communications_lab1_instructions.pdf,技术文档,"A1T4 An alternative image decoder based on lossy image compression is implemented by the
+function compressed decoder. Unfortunately the script was programmed by a lazy PhD
+student and is therefore full of errors. Your mission is to hunt down all bugs.
+Hints: • Keep track of the arrays size under the ”Workspace” subwindow in matlab. • Under the ”Run” button in matlab, you can choose to pause the code execution on errors, making the debugging easier."
+179,wireless_communications_lab1_instructions.pdf,技术文档,"• Under the ”Run” button in matlab, you can set the code to execute when pressing
+the button, avoiding going back and forth between the main script and the function
+being debugged.
+• A breakpoint placed at the end of a function let you investigate the state of the variables just before they are freed by the function return. • When founding a mistake, make sure that it was the only location in the code where this error occurs."
+182,wireless_communications_lab1_instructions.pdf,技术文档,"• Always label the axis (xlabel / ylabel). • Assure that each plot has a meaningful legend. (legend)
+• Use the MATLAB function for export of pictures (saveas) NOT a screenshot."
+231,wireless_communications_lab2_appendix.pdf,技术文档,"We denote the known preamble sequence as p[i], i = 0, . . . , Np − 1, summarized in the vector
+p. The preamble symbols are assumed to have unit energy, i.e. |p[i]|2 = 1.
+TheNp most recently received symbols at time instant n are denoted as the vector rn = (r[n−Np+1], . . . , r[n])T ."
+234,wireless_communications_lab2_appendix.pdf,技术文档,"The problem is now to decide between the following two hypotheses:
+H0 : rn = w
+H1 : rn = hp+w,
+(A.1)
+where the entries of the vectorw are complex Gaussian distributed random variables with zero
+mean and variance σ2
+w, denoted as w[n] ∼ CN (0, σ2
+w).
+The PDF of the complex Gaussian distribution is p(w) = 1 πσ2 w exp ( − |w|2 σ2 w ) ."
+241,wireless_communications_lab2_appendix.pdf,技术文档,"The problem in our case is that the PDF of rn depends on the unknown noise variance σ
+2
+w,
+and in case of H1 also on the unknown channel coefficient h.
+This leads us to the Generalized Likelihood Ratio Test (GLRT), where the unknown parameters are replaced by theirMaximum Likelihood Estimates (MLEs)."
+249,wireless_communications_lab2_appendix.pdf,技术文档,"The parameter h now has to be chosen in order to maximize p(r; h,H1) = 1 ( π ( E Np − |h|2 ))Np exp ( − E − h∗c− hc∗ + |h|2Np E Np − |h|2 ) , (A.11) where, for the sake of simplicity, the abbreviations E = rHr (A.12) for the energy of the received
+sequence, and c = pHr (A.13) for the output of the correlator filter have been introduced."
+250,wireless_communications_lab2_appendix.pdf,技术文档,"sequence, and c = pHr (A.13) for the output of the correlator filter have been introduced.
+The derivative of (A.11) with respect to h is1 ∂ ∂h p(r; h,H1) =Npπh ∗ ( π ( E Np − |h|2 ))−Np−1 exp ( − E − h∗c− hc∗ + |h|2Np E Np − |h|2 ) − ( π ( E Np − |h|2 ))−Np exp ( − E"
+256,wireless_communications_lab2_appendix.pdf,技术文档,"(A.19) We will now show that the denominator of LG is nonnegative and equals zero if and only if σ2 w = 0, i.e. w = 0: Using the Cauchy-Schwarz inequality, we find that |c|2 = |pHw|2 ≤ ‖p‖2 · ‖w‖2 = Npw Hw, (A.20) with equality if and only if p andw are
+linearly dependent, i.e.w = λp with a constant λ ∈ C."
+189,wireless_communications_lab2_instructions.pdf,技术文档,"After all, this would simplify the correlator, since all multiplications could be omitted and the
+correlator could simply be implemented as a summation over Np consecutive received symbols,
+where Np is the length of the preamble.
+First, it is likely that such a data sequence also occurs in the payload data. Consider for instance a black and white bitmap file, where a white pixel is stored as the symbol 0, and a black pixel as 1."
+193,wireless_communications_lab2_instructions.pdf,技术文档,"We see that in the left figure, the
+correlator output rises while the sequence is shifted into the correlator. The peak at the center,
+where the sequence is completely inside the correlator, is not very distinct.
+In the right figure, however, we have a very sharp peak at the center. This happens because, due to the random-like structure of the sequence, the terms in the sum that gives us the correlation tend to cancel each other out."
+200,wireless_communications_lab2_instructions.pdf,技术文档,"A common way to
+generate PN sequences is by means of a linear feedback shift register (LFSR).
+The output of the LFSR is periodic and it can be shown that the statistical properties of the LFSR output closely resemble those of a really random sequence generated by flipping a fair coin Np times."
+201,wireless_communications_lab2_instructions.pdf,技术文档,"The output of the
+LFSR is periodic and it can be shown that the statistical properties of the LFSR output closely
+resemble those of a really random sequence generated by flipping a fair coin Np times.
+In order to reproduce the sequence, the receiver only needs to the position of the LFSR feedback taps, the initial state of the LFSR, and the length of the sequence. In the lab, we use the LFSR depicted in Figure 2.2, initialized with all ones."
+203,wireless_communications_lab2_instructions.pdf,技术文档,"The length of the
+preamble is Np = 100. The bits of the preamble are modulated using binary phase shift keying
+(BPSK), where the bit 0 is mapped to the symbol +1, and the bit 1 is mapped to the symbol−1.
+The Figure 2.3 illustrate the functionning of an LFSR over 4 iterations. 0 1 0 1 1..."
+206,wireless_communications_lab2_instructions.pdf,技术文档,"− 1 in the received signal r[n] = a[n] + w[n].
+The main idea, as already mentioned, is to feed the received signal through a correlator, which correlates the received signal with the known preamble."
+283,wireless_communications_lab3_instructions.pdf,技术文档,"In the lab, we use an oversampling factor of
+L = 4.) The sequence a[k] is then processed by the pulse shaping filter g[k].
+The time-discrete transmitted signal s[k] is then transmitted over a time-discrete baseband channel and filtered by the receiver filter gMF [k]. Now the sample stream can be converted back to symbol rate by simply discarding three out of four samples."
+291,wireless_communications_lab3_instructions.pdf,技术文档,"The ideal lowpass however suffers from the drawback that the impulse response converges quite
+slowly towards zero.
+If we want to implement g[k] as a digital finite impulse response (FIR) filter, we need to implement many filter taps before the impulse response can be considered to be zero."
+292,wireless_communications_lab3_instructions.pdf,技术文档,"If we want to implement g[k] as a digital finite impulse response (FIR)
+filter, we need to implement many filter taps before the impulse response can be considered to
+be zero.
+(Strictly speaking, the impulse response of the ideal lowpass is infinitely long, so we can always only approximate its behavior). Another problem is that we must sample the signal exactly at the ideal time instants."
+297,wireless_communications_lab3_instructions.pdf,技术文档,"(3.5)
+The parameter α is the rolloff factor and determines the filter bandwidth. The two-sided band-
+width of the RC is B = R(1 + α). Thus, the bandwidth of the RC is by a fraction of α larger
+than that of the ideal lowpass.
+Figure 3.3 shows the transfer function and the impulse response Figure 3.3: Transfer function (a) and impulse response (b) of the raised cosine filter of the raised cosine filter for α ∈ {0.2, 0.5, 0.8}."
+309,wireless_communications_lab3_instructions.pdf,技术文档,"3.3 Your Tasks
+A3T1 For the first task we provide an already shaped signal. The system model is slightly dif-
+ferent as we now use a oversampling factor of L = 4. The pulses are RRC shaped with
+a roll-off factor of α = 0.22. Add an AWGN to the system.
+Afterwards write a matched filter (MF) to demodulate the pulses. Demap the symbols and decode the image. Keep the number of receive filter taps as a variable."
+312,wireless_communications_lab3_instructions.pdf,技术文档,"We also provide a func-
+tion rrc that can be used to generate the root raised cosine filter. A3T2 Now implement a complete baseband transmission system to measure the BER:
+(a) Generate a random bitstream. (b) Convert to QPSK symbols.
+(c) Upsample by a factor L = 4. (d) Shape RRC pulses with a roll-off factor of α = 0.22 and 41 filter taps. (e) Add AWGN. (f) Apply matched filter (MF) with a variable number of filter taps. (g) Revert upsampling (i.e., downsample by a factor L = 4)."
+321,wireless_communications_lab4_instructions.pdf,技术文档,"4.1 Effect of a Timing Offset
+The effect of the timing offset can be modelled by including the filter δ(t−εT ) into the effective
+channel. The parameter ε denotes the time offset, normalized by the symbol duration T .
+The matched filter output then becomes z(kTs) = ∞∑ n=−∞ a[n]gRC(kTs − nT − εT ) + w′(kTs). (4.1) Take a look at Figure 4.1, where several RC pulses are plotted. Imagine that we want to detect the data symbol a[0]."
+323,wireless_communications_lab4_instructions.pdf,技术文档,"If we sample the signal exactly at t = 0, all pulses except of the middle
+one are zero, and the received sample is equal to the data symbol plus noise.
+Now assume that we have a timing error of, say, ε = 0.1, which means that the signal arrives a bit too late, and hence our receiver samples the signal at t = −0.1T ."
+343,wireless_communications_lab4_instructions.pdf,技术文档,"Of course,
+Equation (4.6) cannot be implemented in a real system, because we cannot calculate an infinite
+sum.
+We can, however, get an estimate ε̂[n]that is updated every symbol duration by taking all available samples into account: ε̂[n] = − 1 2π arg { 4n−1∑ k=0 x[k](−j)k } ."
+348,wireless_communications_lab4_instructions.pdf,技术文档,"An important measure here is the coherence
+time, which is the duration over which a parameter can assumed to be approximately constant. Let the coherence time for the timing offset be denoted as Tc;ε = Nc;εT .
+Then the estimation algorithm can be implemented as a sliding sumover the 4Nc;ε most recently received samples: ε̂[n] = − 1 2π arg  4n−1∑ k=4(n−Nc;ε) x[k](−j)k ."
+356,wireless_communications_lab4_instructions.pdf,技术文档,"The received signal after matched filtering is given as
+z(t) =
+∞∑
+n=−∞
+a[n]gRC(t− nT − εT ) + w′(t)), (4.9)
+where gRC(t)is the combined impulse response of the pulse shaping filter and the matched
+filter,and is therefore real-valued and even.
+In our lab, gRC(t) is a raised cosine pulse. Further- more, w′(t) is the AWGN with variance σ2 w after matched filtering."
+378,wireless_communications_lab4_instructions.pdf,技术文档,"Now, for all x ∈ (0; 1), the linear interpolator returns
+f(x) = 1/
+√
+2, which is obviously a very bad approximation of the true value if x is around 0.5.
+On the other hand, if we wanted to estimate a value with x ∈ (−1; 0) using the samples f(−1) and f(0), the linear estimation would be quite good."
+392,wireless_communications_lab5_instructions.pdf,技术文档,"The
+left plot shows a sequence of received QPSK symbols after timing correction without any phase
+offset, with an SNR of 8 dB.
+The borders of the decision regions are the x- and y-axis; for example, the symbol demapper decides that the bits b0b1 = 11 have been transmitted if the received symbol lies in the upper right quadrant of the complex plane."
+394,wireless_communications_lab5_instructions.pdf,技术文档,"In Figure 5.1(a) we can
+easily recognized the transmitted QPSK constellation, and we see that most symbols will be
+correctly detected, even though the clouds extend to the coordinate axes and therefore a few
+bit errors will occur.
+Figure 5.1(b) shows the same sequence with a phase error of 20◦. It is obvious that the bit error rate will be far worse if we attempt to demap these symbols without correcting the phase offset."
+400,wireless_communications_lab5_instructions.pdf,技术文档,"(5.4)
+Figure 5.2 illustrates a typical phase noise process for a standard deviation of σ∆θ = 0.004 w
+0.23◦. We see that the phase drift is rather slow, but still non negligible if the transmission is
+longer than about thousand symbols.
+Therefore, the phase offset must be tracked during the transmission. 5.2 Synchronization via Rotation The correction of the phase offset is straightforward. Since the phase offset causes a rotation of the signal space,zε[n] = a[n]ejθ[n] +w′[n]."
+404,wireless_communications_lab5_instructions.pdf,技术文档,"We therefore know that a[n] ∈ {ej( π 2 l+π 4 ) | l ∈ {0, 1, 2, 3}} (5.6) Figure 5.2: Typical phase noise process for σ∆θ = 0.004 Phase Estimator z[n] zε;θ[n] ^ e- j θ [n] Figure 5.3: Phase synchronization unit for all transmitted symbols a[n], and thus
+a[n]4 = e4j(π 2 l+π 4 ) = ej(2πl+π) ≡ −1."
+407,wireless_communications_lab5_instructions.pdf,技术文档,"Exploiting this fact, we can
+derive the following estimator, which operates on a symbol-by-symbol basis (i.e. does not take
+any correlation between the phases into account):
+θ̂[n] =
+1
+4
+arg{−zε[n]4}.
+(5.8) This estimator is approximately unbiased if the SNR is high: E{θ̂[n]} = E{1 4 arg{−zε[n]4}} = E{1 4 arg{−(a[n]ejθ[n] + w′[n])4}} (a) ≈ 1 4 arg{E{−(a[n]ejθ[n] + w′[n])4}} (b) = 1 4 arg{ej4θ[n]} (c) = θ[n]."
+409,wireless_communications_lab5_instructions.pdf,技术文档,"(5.9)
+The approximation (a) is valid for a high SNR, because then the variation of the argument is
+small, and the nonlinear argument operation can be linearized. In this case, the expectation and
+the argument operation can be exchanged.
+Equation (b) holds because the noise has zero-mean and is uncorrelated with the data sequence. The step (c) does not allow us to uniquely identify any θ ∈ [0; 2π)."
+440,wireless_communications_lab6_instructions.pdf,技术文档,"6.2 Diversity
+In the lecture we saw that the probability of an error becomes significant if the channel co-
+efficient h is below a certain threshold. We sometimes refer to such an event as outage. The
+probability for an outage event is pout.
+Hence the probability of successful transmission is: psuccess ≈ 1− pout If the same data is sent over L independent channel realizations, then all coefficients have to be in outage for none of the copies to be received with proper signal strength."
+441,wireless_communications_lab6_instructions.pdf,技术文档,"Hence the probability of successful transmission is:
+psuccess ≈ 1− pout
+If the same data is sent over L independent channel realizations, then all coefficients have to
+be in outage for none of the copies to be received with proper signal strength.
+The probability of successful transmission is therefor much higher and becomes psuccess ≈ 1− (pout) L 6.3 Receive Diversity It is possible to obtain diversity on the receiving side without any modifications of the trans- mitter."
+448,wireless_communications_lab6_instructions.pdf,技术文档,"We consider the following input-output relation. The scalar equation has now
+transformed to a vector problem.
+y = hx+ n (6.4) A matched filter of the form hmf = h∗ ||h|| (6.5) leads to an equivalent channel of: hmf · y = h∗h ||h|| x+ h∗ ||h|| n = ||h||x+ ñ (6.6) hequivalent = ||h|| (6.7) 6.4 Rayleigh Fading A channel model which is often used"
+450,wireless_communications_lab6_instructions.pdf,技术文档,"effect of fading on the channel is the Rayleigh fading.
+The channel coefficient is modeled as a complex circular-symmetric Gaussian random variable h ∼ CN (0, 1). (6.8) 6.5 Your Tasks For the next exercise we assume a slow fading channel with Rayleigh Fading with three re- ceive antennas."
+451,wireless_communications_lab6_instructions.pdf,技术文档,"The channel coefficient is modeled as a complex circular-symmetric Gaussian
+random variable
+h ∼ CN (0, 1). (6.8)
+6.5 Your Tasks
+For the next exercise we assume a slow fading channel with Rayleigh Fading with three re-
+ceive antennas.
+We assume the exaggerated case where the channel coefficient is constant in magnitude and phase during a frame, but completely independent from the coefficient of any other frame or antenna."
+454,wireless_communications_lab6_instructions.pdf,技术文档,"A6T2 Implement three receiver configuration and compare their BER: (1) Single Antenna: Use only the signal received from the first antenna (2) Antenna Select: Use the signal received with the maximum amplitude (3) Maximum Ratio Combining: Combine the
+signal receiver from all available antennas"
+460,wireless_communications_lab7_instructions.pdf,技术文档,"7.2 Acoustic channel
+The audible spectrum of humans spans from about 20 Hz to 20 kHz (depending on the age and the number
+of attended rock concerts).
+The range that is usable for our acoustic transmissions is further limited by the operating range of the audio hardware. This parameter is called frequency response."
+462,wireless_communications_lab7_instructions.pdf,技术文档,"For
+cheap equipment usually only a lower and an upper limit are available, for expensive audio equipment
+the manufacturer provides very detailed information about it. Acoustic waves propagate with a speed of about c = 340m/s in air.
+Following the fundamental relation : λ = c f we get wave lengths between λ20Hz = 17m and λ20 kHz = 1.7 cm. For a typical carrier frequency of 4 kHz we get a wavelength of λ4 kHz = 8.5 cm."
+470,wireless_communications_lab7_instructions.pdf,技术文档,"7.5 Passband transmission
+Because it is not possible to transmit complex baseband signals directly over the real-valued audio-
+channel, we have to leave the baseband (BB) domain and perform the transmission in passband (PB).
+You need to pick a suitable carrier frequency fc. The range of possible values is limited by the sampling frequency, the signal bandwidth and the frequency response of your hardware."
+474,wireless_communications_lab7_instructions.pdf,技术文档,"Those can be removed by means of a low-pass filter. r̃BB[t] = 2 · LP{rdc[t]}
+We will provide you a suitable low-pass filter lowpass.m on moodle.
+7.6 Transmitter specification Information bits To ensure that our assumptions regarding the demapping and the decoding are fulfilled, we use uniform distributed random bits as information bits."
+487,wireless_communications_lab7_instructions.pdf,技术文档,"Use enough bits for your BER plots. Usually you should have simulated 10x more bits than the
+BER you want to justify. this means there should be at least 10 errors to consider the result reliable. 2. Always ensure a fair comparison.
+Be aware of what you compare regarding energy and bandwidth. 3. If you have too much interference from others groups coordinate your carrier frequency with your neighboring cells."
+491,wireless_communications_lab7_instructions.pdf,技术文档,"• Make sure that you plot complex numbers correctly and don’t discard any relevant infor-
+mation. Depending on your application you have to decide whether to plot as < and =,
+magnitude and phase or scatter graph.
+• Label the axis and lines of your plots correctly (see legend, xlabel, ylabel). • Always plot the bit error rate axis logarithmic. A correct grid setting can improve the readability."

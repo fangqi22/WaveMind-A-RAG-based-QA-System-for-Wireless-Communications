@@ -1,0 +1,52 @@
+====================================================
+RAGAS 评测报告
+====================================================
+样本数：466
+
+【整体指标】
+  faithfulness              0.8453  (有效值 465 条)
+  answer_relevancy          0.8428  (有效值 466 条)
+  context_precision         0.7704  (有效值 453 条)
+  context_recall            0.9056  (有效值 466 条)
+
+【按题型分组】
+  application  (n=11)
+    faithfulness: 0.6881
+    answer_relevancy: 0.7716
+    context_precision: 0.6894
+    context_recall: 0.8182
+  comparative  (n=32)
+    faithfulness: 0.8794
+    answer_relevancy: 0.8664
+    context_precision: 0.7885
+    context_recall: 0.8750
+  factual  (n=423)
+    faithfulness: 0.8468
+    answer_relevancy: 0.8429
+    context_precision: 0.7713
+    context_recall: 0.9102
+
+【按难度分组】
+  easy  (n=235)
+    faithfulness: 0.8491
+    answer_relevancy: 0.8501
+    context_precision: 0.7736
+    context_recall: 0.9149
+  medium  (n=231)
+    faithfulness: 0.8413
+    answer_relevancy: 0.8354
+    context_precision: 0.7672
+    context_recall: 0.8961
+
+【Faithfulness 最低的 5 道题】
+  [0.00] N/A
+       13-17A_Novel_Power_Weighted_Multipath_Component_Cl
+  [0.00] N/A
+       25A_Novel_Wireless_Channel_Clustering_Algorithm_Ba
+  [0.00] N/A
+       38深度学习A_Novel_Deep_Learning_Based_Time-Varying_Mul
+  [0.00] N/A
+       6Machine-Learning-Based_3-D_Channel_Modeling_for_U
+  [0.00] N/A
+       introduction.pdf
+====================================================

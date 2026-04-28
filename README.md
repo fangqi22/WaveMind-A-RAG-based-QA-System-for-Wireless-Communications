@@ -1,6 +1,6 @@
 # WaveMind｜A-RAG-based-QA-System-for-Wireless-Communications
 
-> 基于 **Spring Boot 3 + LangChain4j** 实现的企业 / 团队级 RAG 问答系统：支持文档批量入库、语义分块、**BM25 + 向量混合检索（RRF 融合）**、查询重写、对话短期记忆、SSE 流式问答，并内置 RAGAS 评测管线。
+> 基于 **Spring Boot 3 + LangChain4j** 实现的团队级 RAG 问答系统：支持文档批量入库、语义分块、**BM25 + 向量混合检索（RRF 融合）**、查询重写、对话短期记忆、SSE 流式问答，并内置 RAGAS 评测管线。
 
 [![Java](https://img.shields.io/badge/Java-17+-orange.svg)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.6-brightgreen.svg)](https://spring.io/projects/spring-boot)
